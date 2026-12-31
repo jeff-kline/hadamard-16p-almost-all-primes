@@ -2,7 +2,7 @@
 
 Jeffery Kline
 
-**Status.** Version 1.0.0, 31 December 2026 (UTC). The proofs have been checked by AI reviews, including process-separated ones; no independent human expert has examined them. Previous version: [v0.9.0](https://github.com/jeff-kline/hadamard-16p-almost-all-primes/releases/tag/v0.9.0), [doi:10.5281/zenodo.25823279](https://doi.org/10.5281/zenodo.25823279). [Read the paper (PDF)](paper/main.pdf) · [Review record](audit/README.md) · [Release record](ADMISSION.md)
+**Status.** Version 1.0.0, 31 December 2026 (UTC), [doi:10.5281/zenodo.25823568](https://doi.org/10.5281/zenodo.25823568). The proofs have been checked by AI reviews, including process-separated ones; no independent human expert has examined them. Previous version: [v0.9.0](https://github.com/jeff-kline/hadamard-16p-almost-all-primes/releases/tag/v0.9.0), [doi:10.5281/zenodo.25823279](https://doi.org/10.5281/zenodo.25823279). [Read the paper (PDF)](paper/main.pdf) · [Review record](audit/README.md) · [Release record](ADMISSION.md)
 
 A Hadamard matrix of order $n$ is an $n\times n$ matrix of signs whose rows are pairwise orthogonal. Hadamard's conjecture asks for one at every multiple of four. [Young](https://hexagonmath.org/pdf/2612.10047v1) recently proved that almost every multiple of eight is a Hadamard order. Building on his construction, [Farrell](https://hexagonmath.org/pdf/2612.12647v2) and the [Hadamard Lab](https://github.com/hadamard-matrix-notes/hadamard/blob/569a714050d8bc02ae95cb0a46d81c3202256f4a/research/BH4m.pdf) obtained real Hadamard matrices of orders $4P$, $8P$ and $32P$ for almost all primes $P$ congruent to $1$ modulo $8$, $5$ modulo $8$ and $3$ modulo $4$, respectively.
 
@@ -39,6 +39,10 @@ The folder [`lean/`](lean/README.md) formalizes selected finite steps of Lemma 1
 | Lemma 4, Lemma 5 | no |
 
 Why partial: the formalization was a one-hour lane on the finite step that is new here. It covers selected finite steps. We did not formalize our two-switch adaptation of Young's construction in Sections 3–8 or the sieve and zero-free-region arguments.
+
+## Citation
+
+Please cite version 1.0.0 by its DOI, [10.5281/zenodo.25823568](https://doi.org/10.5281/zenodo.25823568). The concept DOI [10.5281/zenodo.25823278](https://doi.org/10.5281/zenodo.25823278) always resolves to the latest version.
 
 ## Reviews
 

@@ -3,6 +3,8 @@ message: "Please cite this work using the version information below."
 title: "Real Hadamard matrices of order 16P for almost all primes"
 type: software
 version: "1.0.0"
+doi: "10.5281/zenodo.25823568"
+date-released: "2026-12-31"
 repository-code: "https://github.com/jeff-kline/hadamard-16p-almost-all-primes"
 authors:
   - family-names: Kline
