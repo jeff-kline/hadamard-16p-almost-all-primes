@@ -7,7 +7,7 @@
 \usepackage[colorlinks,allcolors=pine,pdftitle={Real Hadamard matrices of order 16P for almost all primes},pdfauthor={Jeffery Kline}]{hyperref}
 \pagestyle{fancy}\fancyhf{}
 \fancyhead[L]{\small\color{pine}Hadamard matrices of order 16P}
-\fancyhead[R]{\small Version 0.9.0, provisional}
+\fancyhead[R]{\small Version 1.0.0}
 \fancyfoot[C]{\thepage}
 \setlength{\emergencystretch}{2.5em}
 \allowdisplaybreaks
@@ -20,7 +20,7 @@
 \vspace{10pt}
 {\large Jeffery Kline\par}
 \vspace{4pt}
-{\small December 31, 2026\\[3pt]Version 0.9.0, provisional\par}
+{\small December 31, 2026\\[3pt]Version 1.0.0\\[2pt]First public release and DOI: December 31, 2026 (UTC)\par}
 \end{center}
 \vspace{6pt}
 \begin{abstract}
@@ -28,16 +28,19 @@ A Hadamard matrix of order $n$ is an $n\times n$ matrix of signs whose rows are 
 
 We prove that for all but $O(x/(\log x\log\log x))$ primes $P\le x$ there is a real Hadamard matrix of order $16P$. The new case is $P\equiv3\pmod 4$, half of all primes, where the previous real multiplier was $32$. Under nonvanishing of Dirichlet $L$-functions of power-of-two modulus to the right of the critical line, the exceptions number $O((x/\log x)(\log\log x/\log x)^{1/4})$.
 
-The key step preserves two anticommuting signed symmetries through Young's construction at order $8m$, where $m$ is the odd part of $P-1$. These symmetries cut the matrix into blocks of order four, and an order-four form of Kline's paired conference lift then gives order $16P$. The family has density zero, so this does not increase Young's lower bound of $1/8$ for the density of real Hadamard orders. This draft is provisional.
+The key step preserves two anticommuting signed symmetries through Young's construction at order $8m$, where $m$ is the odd part of $P-1$. These symmetries cut the matrix into blocks of order four, and an order-four form of Kline's paired conference lift then gives order $16P$. The family has density zero, so this does not increase Young's lower bound of $1/8$ for the density of real Hadamard orders.
 \end{abstract}
 
 \input{body}
 
-\section*{Status of this draft}
-This is version 0.9.0, a provisional release. The integrated manuscript was assembled on December 31, 2026, from proof notes written the same day. Time-limited, process-separated AI reviews of the finite construction and of the analytic argument are recorded in the release repository with their dispositions. A full review is planned before version 1.0.0. Novelty is claimed only relative to the preprints named in Section~1, as they stood on December 31, 2026.
+\section*{Formal verification}
+The release repository contains a partial formalization in Lean~4 with Mathlib. It checks the finite linear algebra used in Lemma 1: the Gram identity for $Z$, the zero diagonals of $S_1$, $S_2$ and $S_1S_2$ behind the free Klein four action, the normalization of the two-by-two cells, the Gram matrix of a conference matrix tensored with $F\otimes F$, the sum and difference of orthogonal rows, and the order count. It does not formalize Lemma 1 as a whole, the construction of Sections 3--8 or the analytic argument.
 
 \section*{Role of AI}
-AI assisted the derivations, the literature search and the exposition under the author's direction. Process-separated AI reviews checked the proofs; they are not independent expert peer review, and no independent human expert has examined the proofs. The release repository records the sources, the reviews and their dispositions.
+AI assisted the derivations, the formalization, the literature search and the exposition under the author's direction. Process-separated AI reviews checked the proofs; they are not independent expert peer review, and no independent human expert has examined the proofs. The Lean kernel checks the formal proofs. The release repository records the sources, the reviews and their dispositions.
+
+\section*{Release history}
+{\sloppy Version 0.9.0, a provisional release, was released publicly at {\def\UrlBreaks{\do\/\do-}\url{https://github.com/jeff-kline/hadamard-16p-almost-all-primes}} on December 31, 2026, at 05:36 UTC, and its DOI, \href{https://doi.org/10.5281/zenodo.25823279}{doi:10.5281/zenodo.25823279}, was registered at 05:50 UTC. It contains Theorems 1 and 2 and their proofs. Version 1.0.0 rewrites the introduction, gives full proofs of Lemmas 3 and 4 in place of sketches, makes the credit to Farrell and the Hadamard Lab precise, corrects several citation locators, and adds the partial formalization in Lean; no theorem changed.\par}
 
 \begin{thebibliography}{HL}
 \bibitem[F1]{F1} P.~Farrell, \emph{Hadamard orders $4P$ for almost all primes $P$ congruent to 1 modulo 8 via Young's construction}, Hexagon preprint \href{https://hexagonmath.org/pdf/2612.11821v1}{2612.11821v1}, 2026.

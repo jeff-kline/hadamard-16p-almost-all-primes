@@ -2,8 +2,7 @@ cff-version: 1.2.0
 message: "Please cite this work using the version information below."
 title: "Real Hadamard matrices of order 16P for almost all primes"
 type: software
-version: "0.9.0"
-date-released: "2026-12-31"
+version: "1.0.0"
 repository-code: "https://github.com/jeff-kline/hadamard-16p-almost-all-primes"
 authors:
   - family-names: Kline

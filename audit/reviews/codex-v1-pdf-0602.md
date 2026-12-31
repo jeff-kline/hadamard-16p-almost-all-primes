@@ -1,0 +1,3 @@
+# Check of the working v1.0.0 PDF · 31 December 2026
+
+Compared the printed text of the 27-page v1 PDF (06:01 UTC working tree, body at 314b9d0) to the release edits. Theorems 1–2 and rates agree with the v0.9.0 tag. The abstract has the expected deletion of provisional status. The prior-work comparisons, ordinary-point and oddness clarifications, uniform exponent, §14 dependencies and Walsh step are present. The formalization scope and identification of 10.5281/zenodo.25823279 as the v0.9.0 DOI check out. No blocking problem found. This was a PDF text and source check, not a Lean build or another independent proof audit.
