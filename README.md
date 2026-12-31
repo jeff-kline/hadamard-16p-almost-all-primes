@@ -2,7 +2,7 @@
 
 Jeffery Kline
 
-**Status: version 1.0.0 admitted 2026-12-31 (UTC).** Tag [`v1.0.0`](https://github.com/jeff-kline/hadamard-16p-almost-all-primes/releases/tag/v1.0.0), version DOI [10.5281/zenodo.25823568](https://doi.org/10.5281/zenodo.25823568), all versions [10.5281/zenodo.25823278](https://doi.org/10.5281/zenodo.25823278). The proofs have been checked by AI reviews, including process-separated ones; no independent human expert has examined them. Previous version: [v0.9.0](https://github.com/jeff-kline/hadamard-16p-almost-all-primes/releases/tag/v0.9.0), a provisional release. [Read the paper (PDF)](paper/main.pdf) · [Review record](audit/README.md) · [Release record](ADMISSION.md)
+**Status: version 1.0.0 admitted 2026-12-31 (UTC).** Tag [`v1.0.0`](https://github.com/jeff-kline/hadamard-16p-almost-all-primes/releases/tag/v1.0.0), version DOI [10.5281/zenodo.25823568](https://doi.org/10.5281/zenodo.25823568), all versions [10.5281/zenodo.25823278](https://doi.org/10.5281/zenodo.25823278). The proofs have been checked by AI reviews, including process-separated ones; no independent human expert has examined them. Previous version: [v0.9.0](https://github.com/jeff-kline/hadamard-16p-almost-all-primes/releases/tag/v0.9.0), a provisional release. [Read the paper (PDF)](paper/main.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.13205) · [Review record](audit/README.md) · [Release record](ADMISSION.md)
 
 A Hadamard matrix of order $n$ is an $n\times n$ matrix of signs whose rows are pairwise orthogonal. Hadamard's conjecture asks for one at every multiple of four. [Young](https://hexagonmath.org/pdf/2612.10047v1) recently proved that almost every multiple of eight is a Hadamard order. Building on his construction, [Farrell](https://hexagonmath.org/pdf/2612.12647v2) and the [Hadamard Lab](https://github.com/hadamard-matrix-notes/hadamard/blob/569a714050d8bc02ae95cb0a46d81c3202256f4a/research/BH4m.pdf) obtained real Hadamard matrices of orders $4P$, $8P$ and $32P$ for almost all primes $P$ congruent to $1$ modulo $8$, $5$ modulo $8$ and $3$ modulo $4$, respectively.
 
@@ -43,6 +43,8 @@ Why partial: the formalization was a one-hour lane on the finite step that is ne
 ## Citation
 
 Please cite version 1.0.0 by its DOI, [10.5281/zenodo.25823568](https://doi.org/10.5281/zenodo.25823568). The concept DOI [10.5281/zenodo.25823278](https://doi.org/10.5281/zenodo.25823278) always resolves to the latest version.
+
+The paper is also deposited on Hexagon as [hexagon:2612.13205](https://hexagonmath.org/abs/2612.13205) under CC BY 4.0. Hexagon does not assign DOIs, so please cite the version DOI.
 
 ## Reviews
 
