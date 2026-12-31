@@ -24,7 +24,7 @@ The paper (`paper/body.tex`) is a mechanical conversion of the integrated manusc
 | [Claims check](reviews/codex-claims-fix-1.md) | Codex, 31 Dec 05:09 UTC | Abstract and README against the theorems | No theorem correction; four wording edits | All four applied 31 Dec |
 | [Priority refresh](reviews/codex-priority-refresh-0510.md) | Codex, 31 Dec 05:09 UTC | Hexagon listing, Farrell and Hadamard Lab indexes | No superseding result; targeted only | Recorded; a logged P1 search is still needed |
 | Finite audit A | Fable, time-limited | Sections 2–8, via the component notes | Pending | — |
-| Analytic audit B | Fable, time-limited | Sections 9–14, via the component notes | Pending | — |
+| [Analytic audit B](reviews/fable-audit-b-analytic.md) | Fable, process-separated, about 20 minutes, 31 Dec | Component notes 189 §8, 190 §§1, 3–4, 191, and all imports | FATAL: none. 189 §8 and 190 §§1, 3–4 verified; 191 §§2, 4, 5 verified; 191 estimate (3) and the gap lemma written only as sketches; imports match the sources. (The report's date line reads 30 December; it was written on 31 December UTC.) | Six exposition and citation fixes sent to Codex to map onto H16P §§9–14 (pending) |
 
 ## Not yet covered by any review
 
