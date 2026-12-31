@@ -1,0 +1,30 @@
+# Review record for draft version 0.9.0
+
+All reviews below are by AI systems. None is independent expert peer review, and no independent human expert has examined the proofs.
+
+## Inputs
+
+The paper (`paper/body.tex`) is a mechanical conversion of the integrated manuscript `inputs/H16P.md`, frozen on 31 December 2026 at 04:58 UTC. The component notes `inputs/SIXTEEN-189.md`, `inputs/FULL-DIVISOR-190.md` and `inputs/NO-GRH-191.md` are the drafts it was assembled from; the integrated manuscript uses different grid parameters for its faster estimate (Section 14).
+
+| File | SHA-256 |
+|---|---|
+| `inputs/H16P.md` | `e17c89901094813064b99d9433ca35fc668f7332d0c3ebc76332f00d5ce0d583` |
+| `inputs/SIXTEEN-189.md` | `0807eead97ed662a8108bc9ff6c01036e86a1d6dac9b4ea42c6fa6a0c678483b` |
+| `inputs/FULL-DIVISOR-190.md` | `6bbfc9fcab46ffc38503ed3b3a4085dd56e5a402f4998f7d21cde4559498f383` |
+| `inputs/NO-GRH-191.md` | `bbdde07465dafe7e4ea8a8887f6b78d820a5ff168da89096ac85d0eb9e8895be` |
+
+## Reviews
+
+| Review | By | Covered | Result | Disposition |
+|---|---|---|---|---|
+| Spot check of Lemma 1 | Claude (coordinator), 31 Dec | Section 2: the free Klein-four action and the Gram matrix of $Z$ | Both verified; the final label-filling step not checked | None needed |
+| [Interim finite review](reviews/codex-interim-finite-0507.md) | Codex (the prover), 31 Dec 05:07 UTC | Sections 2–8 of the integrated manuscript | No blocking error | None needed. This is the prover's own rederivation, not a process-separated review |
+| Finite audit A | Fable, time-limited | Sections 2–8, via the component notes | Pending | — |
+| Analytic audit B | Fable, time-limited | Sections 9–14, via the component notes | Pending | — |
+
+## Not yet covered by any review
+
+- A process-separated check of the integrated manuscript itself, as opposed to its component notes.
+- The faster estimate of Section 14 with the integrated manuscript's grid parameters.
+- A claims check of the abstract and README against the theorems.
+- A logged prior-work search.

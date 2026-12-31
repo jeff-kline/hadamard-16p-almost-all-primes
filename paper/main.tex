@@ -1,0 +1,41 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=1.04in,headheight=16pt]{geometry}
+\IfFileExists{glyphtounicode.tex}{\input{glyphtounicode}\pdfgentounicode=1}{}
+\usepackage{amsmath,amsthm,amssymb,xcolor,fancyhdr,booktabs}
+\usepackage[expansion=false]{microtype}
+\definecolor{pine}{RGB}{10,89,84}
+\usepackage[colorlinks,allcolors=pine,pdftitle={Real Hadamard matrices of order 16P for almost all primes},pdfauthor={Jeffery Kline}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{pine}Hadamard matrices of order 16P}
+\fancyhead[R]{\small Draft version 0.9.0}
+\fancyfoot[C]{\thepage}
+\setlength{\emergencystretch}{2.5em}
+\allowdisplaybreaks
+\renewcommand{\labelitemi}{$\bullet$}
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\LARGE\bfseries Real Hadamard matrices of order $16P$\\[3pt] for almost all primes\par}
+\vspace{10pt}
+{\large Jeffery Kline\par}
+\vspace{4pt}
+{\small December 31, 2026\\[3pt]Draft version 0.9.0, provisional and not yet released\par}
+\end{center}
+\vspace{6pt}
+\begin{abstract}
+A Hadamard matrix of order $n$ is an $n\times n$ matrix of signs whose rows are pairwise orthogonal. Hadamard's conjecture, that one exists whenever $n$ is a multiple of four, remains open. Young recently proved that almost every multiple of eight is a Hadamard order. Building on his construction, Farrell and the Hadamard Lab obtained real Hadamard matrices of orders $4P$, $8P$ and $32P$ for almost all primes $P$ congruent to $1$ modulo $8$, $5$ modulo $8$ and $3$ modulo $4$, respectively.
+
+We prove that for all but $O(x/(\log x\log\log x))$ primes $P\le x$ there is a real Hadamard matrix of order $16P$. The new case is $P\equiv3\pmod 4$, half of all primes, where the previous real multiplier was $32$. Under nonvanishing of Dirichlet $L$-functions of power-of-two modulus to the right of the critical line, the number of exceptions falls to $O((x/\log x)(\log\log x/\log x)^{1/4})$.
+
+The mechanism preserves two anticommuting signed symmetries through every correction, matching and filling step of Young's construction at order $8m$, where $m$ is the odd part of $P-1$. The two symmetries support two successive Walsh transformations that cut the matrix into blocks of order four, and an order-four form of Kline's paired conference lift then gives order $16P$. A six-dimensional construction handles the gaps excluded by the three-square theorem, and a weighted second moment over shifted primes removes the hypothesis on zeros. The same argument gives such doubly symmetric matrices of order $8m$ for all but $O(x/\log\log x)$ odd $m\le x$. The family of orders $16P$ has density zero, so the lower density $1/8$ of known Hadamard orders is unchanged. This draft is provisional: its proofs have been only partly reviewed.
+\end{abstract}
+
+\input{body}
+
+\section*{Status of this draft}
+This is draft version 0.9.0. The integrated manuscript was assembled on December 31, 2026, from proof notes written the same day. Time-limited, process-separated AI reviews of the finite construction and of the analytic argument are recorded in the release repository with their dispositions. A full review is planned before version 1.0.0. Novelty is claimed only relative to the preprints named in Section~1, as they stood on December 31, 2026.
+
+\section*{Role of AI}
+AI assisted the derivations, the literature search and the exposition under the author's direction. Process-separated AI reviews checked the proofs; they are not independent expert peer review, and no independent human expert has examined the proofs. The release repository records the sources, the reviews and their dispositions.
+
+\end{document}
