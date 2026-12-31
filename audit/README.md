@@ -34,4 +34,4 @@ The paper (`paper/body.tex`) is a mechanical conversion of the integrated manusc
 - A process-separated check of the edits made by the fix files.
 - The proofs inside the imported preprints of Young and Farrell, which are unrefereed.
 - A process-separated claims check of the abstract and README.
-- A logged prior-work search.
+- A full prior-work review. A quick logged search was made on 31 December ([log](P1-SEARCH-LOG.md)); Codex rechecked priority at 05:20 UTC ([record](reviews/codex-priority-recheck-0521.md)).

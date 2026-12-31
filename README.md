@@ -18,7 +18,7 @@ Young proved real Hadamard matrices of order $8m$ for almost all $m$. For primes
 - **A faster rate under a zero hypothesis (Theorem 2).** Assuming nonvanishing of Dirichlet $L$-functions of power-of-two modulus on the half-plane to the right of the critical line, the number of exceptions is $O((x/\log x)(\log\log x/\log x)^{1/4})$.
 - **Two anticommuting symmetries (Sections 3–7).** A real Hadamard matrix of order $8m$ with two anticommuting signed symmetries exists for all but $O(x/\log\log x)$ odd $m\le x$. Lemma 1 turns such a matrix of order $4(P-1)$ into one of order $16P$. This is the reusable step: any construction of order $4(P-1)$ with the two symmetries gives order $16P$.
 
-Not new: we adapt Young's construction and Farrell's divisor selection, and use Farrell's finite filler results and classical analytic estimates as stated in their sources. Lemma 1 is an order-four form of the paired conference lift of [Kline's order-4792 paper](https://doi.org/10.5281/zenodo.24597897). Novelty is claimed only relative to the preprints named in Section 1 of the paper, as they stood on 31 December 2026; no systematic prior-work search has been made for this draft.
+Not new: we adapt Young's construction and Farrell's divisor selection, and use Farrell's finite filler results and classical analytic estimates as stated in their sources. Lemma 1 is an order-four form of the paired conference lift of [Kline's order-4792 paper](https://doi.org/10.5281/zenodo.24597897). Novelty is claimed only relative to the preprints named in Section 1 of the paper, as they stood on 31 December 2026, and to a quick logged search; see [the search log](audit/P1-SEARCH-LOG.md).
 
 ## Earlier work
 

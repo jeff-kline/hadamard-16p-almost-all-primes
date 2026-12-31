@@ -10,6 +10,6 @@ State: DRAFT. The author asked on 31 December 2026 (UTC) for a provisional versi
 
 | Gate | Status | Evidence and limits |
 |---|---|---|
-| P1 prior work and credit | PARTIAL | Comparison only with the preprints of Young, Farrell and the Hadamard Lab, as they stood on 31 December 2026. No logged search of GitHub, Zenodo, arXiv, Hexagon or aiXiv for this draft. |
+| P1 prior work and credit | PARTIAL | A quick logged search of GitHub, Farrell's and the Hadamard Lab's repositories, arXiv, Hexagon, aiXiv and Zenodo on 31 December 2026, 05:20–05:22 UTC ([log](audit/P1-SEARCH-LOG.md)), and Codex's priority recheck at 05:20 UTC: no source states real order $16P$ for almost all primes $P\equiv3\pmod 4$. Not a full review: no journal indexes or citation tracing. |
 | A1 claims and artifacts | PARTIAL | Paper typeset from the frozen integrated manuscript `audit/inputs/H16P.md`. Reviews in progress; see `audit/README.md`. |
 | R1 release and stewardship | NOT STARTED | No tag, archive or DOI. |
