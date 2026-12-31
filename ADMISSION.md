@@ -4,7 +4,7 @@
 
 ## Draft version 0.9.0
 
-State: DRAFT. The author asked on 31 December 2026 (UTC) for a provisional version 0.9.0 in a private repository as soon as possible, with expedited, bounded reviews, and a version 1.0. On 31 December 2026 the author asked for the repository to be made public ("make it public"); it was made public at about 05:27 UTC.0 after full review. The repository is private to the author.
+State: DRAFT. The author asked on 31 December 2026 (UTC) for a provisional version 0.9.0 in a private repository as soon as possible, with expedited, bounded reviews, and a version 1.0.0 after full review. On 31 December 2026 the author asked for the repository to be made public ("make it public"); it was made public at about 05:27 UTC.
 
 **Prose.** On 31 December 2026 (UTC) the author approved the abstract, and later the same day a shorter 200-word version that replaced it. The README introduction repeats it with links. The dated entry is kept with the release workspace.
 
