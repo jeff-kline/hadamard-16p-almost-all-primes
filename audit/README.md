@@ -29,7 +29,7 @@ The paper (`paper/body.tex`) is a mechanical conversion of the integrated manusc
 ## Not yet covered by any review
 
 - A process-separated check of the integrated manuscript itself, as opposed to its component notes. Both Fable audits read the component notes 189–191; the integrated manuscript differs in its grid parameters.
-- The faster estimate of Section 14 with the integrated manuscript's grid parameters (checked only by Codex).
+- A process-separated review of the faster estimate of Section 14 with the integrated manuscript's grid parameters (Codex checked it in its own review).
 - The $8P$ and $4P$ transfers of Section 2 (checked only by Codex).
 - A process-separated check of the edits made by the fix files.
 - The proofs inside the imported preprints of Young and Farrell, which are unrefereed.
