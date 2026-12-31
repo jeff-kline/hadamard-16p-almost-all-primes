@@ -6,7 +6,7 @@
 
 State: DRAFT. The author asked on 31 December 2026 (UTC) for a provisional version 0.9.0 in a private repository as soon as possible, with expedited, bounded reviews, and a version 1.0.0 after full review. The repository is private to the author.
 
-**Prose.** The abstract and README introduction are drafts and have not been approved by the author.
+**Prose.** On 31 December 2026 (UTC) the author approved the abstract, which the README introduction repeats with links. The dated entry is kept with the release workspace.
 
 | Gate | Status | Evidence and limits |
 |---|---|---|
