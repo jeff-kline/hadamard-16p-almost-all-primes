@@ -1,6 +1,6 @@
 # Release record
 
-**Current verdict: not admitted.** Draft version 0.9.0, 31 December 2026 (UTC). Jeffery Kline. This draft is provisional and public. It has not been tagged or archived and has no DOI. Admission under the [public research standard](https://jeff-kline.github.io/posts/research-program/index.html) would be a release decision; it would not certify correctness or priority, and it is not peer review.
+**Current verdict: not admitted.** Version 0.9.0, 31 December 2026 (UTC). Jeffery Kline. This version is a provisional release, tagged `v0.9.0` and archived on Zenodo on 31 December 2026 (UTC); it is not admitted under the release standard, which requires the full review planned for version 1.0.0. Admission under the [public research standard](https://jeff-kline.github.io/posts/research-program/index.html) would be a release decision; it would not certify correctness or priority, and it is not peer review.
 
 ## Draft version 0.9.0
 

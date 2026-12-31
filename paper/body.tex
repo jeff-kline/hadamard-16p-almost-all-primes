@@ -34,8 +34,8 @@ Here (G) means nonvanishing on $\Re s>1/2$ of Dirichlet $L$-functions of power-o
 \subsection*{Background and inputs}
 
 \begin{itemize}
-\item[{[Y]}] C. Young, \href{https://hexagonmath.org/pdf/2612.10047v1}{Almost all multiples of eight are Hadamard orders}, \S{}\S{}2--11.
-\item[{[F1]}] P. Farrell, \href{https://hexagonmath.org/pdf/2612.11821v1}{Hadamard orders $4P$ for almost all primes $P$ congruent to 1 modulo 8 via Young's construction}, \S{}\S{}3--5 and 9.
+\item[{[Y]}] C. Young, \href{https://hexagonmath.org/pdf/2612.10047v1}{Almost all multiples of eight are Hadamard orders}, \ensuremath{\S}\ensuremath{\S}2--11.
+\item[{[F1]}] P. Farrell, \href{https://hexagonmath.org/pdf/2612.11821v1}{Hadamard orders $4P$ for almost all primes $P$ congruent to 1 modulo 8 via Young's construction}, \ensuremath{\S}\ensuremath{\S}3--5 and 9.
 \item[{[F2]}] P. Farrell, \href{https://hexagonmath.org/pdf/2612.12647v2}{Quaternary Hadamard orders $4m$ for almost all odd $m$}, Lemma 7 and Proposition 9.
 \item[{[K]}] J. Kline, \href{https://doi.org/10.5281/zenodo.24597897}{A Hadamard matrix of order 4792}, for the antecedent paired conference lift.
 \item[{[HL]}] Hadamard Lab, \href{https://github.com/hadamard-matrix-notes/hadamard/blob/569a714050d8bc02ae95cb0a46d81c3202256f4a/research/BH4m.pdf}{Quaternary Hadamard matrices at almost all multiples of four}, Theorem 1.2, for comparison.
@@ -83,7 +83,7 @@ Four conference rows omit each specified ordinary point on their side, seeing th
 \setcounter{section}{2}
 \section{Finite setup}
 
-We use packets as in [Y, \S{}2]. A packet of length $l$ and order $B$ is a matrix polynomial $P(z)=\sum_{i=0}^{l-1}P_i z^i$ with $P(z)P(z^{-1})^t=P(z^{-1})^tP(z)=2lI_B$. There are two equally sized index colors. Each row of each coefficient has one sign in each column color, and each column has one sign in each row color, with all remaining entries zero. Use the packet hypotheses of [Y, \S{}2] with a common dyadic order $B\ge8$ through the required lengths, and write
+We use packets as in [Y, \ensuremath{\S}2]. A packet of length $l$ and order $B$ is a matrix polynomial $P(z)=\sum_{i=0}^{l-1}P_i z^i$ with $P(z)P(z^{-1})^t=P(z^{-1})^tP(z)=2lI_B$. There are two equally sized index colors. Each row of each coefficient has one sign in each column color, and each column has one sign in each row color, with all remaining entries zero. Use the packet hypotheses of [Y, \ensuremath{\S}2] with a common dyadic order $B\ge8$ through the required lengths, and write
 \[
  g=16^{6B},\quad G=64g,\quad D=2gG,\quad M=Dg.
 \]
@@ -92,36 +92,36 @@ Use [Y, Theorem 2.1] with $L=De$ for odd $e$, $w=qL$ with $q>0$ divisible by $g$
  n=w-u,\quad v=L-u,\quad p=w-2u-1,\quad k=u+1=2t,\quad
  \ell=L/2,\quad j=\ell-u,\quad v=\ell+j .
 \]
-Throughout \S{}\S{}3--7 the scalar $t$ means $k/2$, whereas a superscript $t$ on a matrix denotes transpose. We write $p+1$ explicitly for the side size called $a$ by Young, reserving $a,c$ for the two sparse weights. The omission table $Z$ of \S{}5 is local to that section and distinct from the matrix in Lemma 1. The correction arrays $h$ in \S{}\S{}5 and 6 live on different groups and are chosen separately.
+Throughout \ensuremath{\S}\ensuremath{\S}3--7 the scalar $t$ means $k/2$, whereas a superscript $t$ on a matrix denotes transpose. We write $p+1$ explicitly for the side size called $a$ by Young, reserving $a,c$ for the two sparse weights. The omission table $Z$ of \ensuremath{\S}5 is local to that section and distinct from the matrix in Lemma 1. The correction arrays $h$ in \ensuremath{\S}\ensuremath{\S}5 and 6 live on different groups and are chosen separately.
 
 Require $p$ prime, $\min(u,v)\ge8gG^2$, $L\ge100k$ and $L\ge u(\log u)^3$. We additionally require that $k$ be a sum of three squares.
 
 A weighing matrix of weight $n$ is a square matrix $W$ over $\{0,\pm1\}$ with $WW^t=nI$. A labelled matrix before folding has $2n$ column labels of common multiplicity called the width. Every row meets $n$ distinct labels, its pattern. A balanced collection has equal counts of every pattern and its complement. Direct sums with common labels add widths.
 
-\textbf{Lemma 2 (finite construction).} With these hypotheses there is a balanced labelled matrix of width $4d'$ with $d'$ odd, $d'\ll B^2L^{14}$, and signed permutations satisfying (1) with this matrix in place of $H$. On column labels the switches induce respectively the tag reversal $\sigma$ and the side exchange $\tau$ of \S{}3.1. The latter fixes the shared labels $E$ pointwise. The label orbits outside $E$ have size four, and those in $E$ have size two. For any prime $r\ge C B^3 L^{14}$ with $Q(2r)$ we obtain $H(8nr)$ with (1), where $C$ is an absolute constant.
+\textbf{Lemma 2 (finite construction).} With these hypotheses there is a balanced labelled matrix of width $4d'$ with $d'$ odd, $d'\ll B^2L^{14}$, and signed permutations satisfying (1) with this matrix in place of $H$. On column labels the switches induce respectively the tag reversal $\sigma$ and the side exchange $\tau$ of \ensuremath{\S}3.1. The latter fixes the shared labels $E$ pointwise. The label orbits outside $E$ have size four, and those in $E$ have size two. For any prime $r\ge C B^3 L^{14}$ with $Q(2r)$ we obtain $H(8nr)$ with (1), where $C$ is an absolute constant.
 
 \setcounter{subsection}{0}
 \subsection{The two actions}
 
-Denote the two disjoint sides of [Y, \S{}4.1] by $A,A'$ of size $p+1$ and the shared set by $E$ of size $2u$. Split each side into $q-1$ ordinary groups of size $L$ and an exceptional group $A_0,A'_0$ of size $2j$. Adjoining $E$ on both sides completes each exceptional group to size $L$. Match the sides position by position. All groups use pairs of positions tagged 0 and 1, with aligned tags on $E$. Let $\sigma$ flip every tag and $\tau$ exchange the sides, fixing $E$ pointwise. They commute. The unsigned column actions of the two switches will induce $\sigma,\tau$ respectively.
+Denote the two disjoint sides of [Y, \ensuremath{\S}4.1] by $A,A'$ of size $p+1$ and the shared set by $E$ of size $2u$. Split each side into $q-1$ ordinary groups of size $L$ and an exceptional group $A_0,A'_0$ of size $2j$. Adjoining $E$ on both sides completes each exceptional group to size $L$. Match the sides position by position. All groups use pairs of positions tagged 0 and 1, with aligned tags on $E$. Let $\sigma$ flip every tag and $\tau$ exchange the sides, fixing $E$ pointwise. They commute. The unsigned column actions of the two switches will induce $\sigma,\tau$ respectively.
 
-Represent $k=x^2+y^2+z^2$ with $x,y$ odd and $z$ even when $k\equiv2\bmod4$, and all even otherwise. The choices follow by reducing squares modulo four. As in [F2, \S{}2] use Young's four slots $(x,y,0,z)$. Use the symmetric square-weight factors $P_x,P_y,P_z$ of [Y, Lemma 4.1], acting on separate coordinates, with factor $[0]$ of order one for a zero. Write $d$ for the product of their odd orders and $b_*$ for the largest. Then $2b_*\le j$ for large $u$ and $d\ll L^3$, since each order is $O(1+u\log u)$. Put
+Represent $k=x^2+y^2+z^2$ with $x,y$ odd and $z$ even when $k\equiv2\bmod4$, and all even otherwise. The choices follow by reducing squares modulo four. As in [F2, \ensuremath{\S}2] use Young's four slots $(x,y,0,z)$. Use the symmetric square-weight factors $P_x,P_y,P_z$ of [Y, Lemma 4.1], acting on separate coordinates, with factor $[0]$ of order one for a zero. Write $d$ for the product of their odd orders and $b_*$ for the largest. Then $2b_*\le j$ for large $u$ and $d\ll L^3$, since each order is $O(1+u\log u)$. Put
 \[
  a=x^2,\qquad c=y^2+z^2,\qquad a+c=k,\qquad a\equiv c\equiv t\pmod2 .
 \]
 
-Start with $2d$ copies of [Y, \S{}4.2] and one matrix of [Y, \S{}4.4] with $2d$ channels, of total width $4d$. We recall the actions explicitly.
+Start with $2d$ copies of [Y, \ensuremath{\S}4.2] and one matrix of [Y, \ensuremath{\S}4.4] with $2d$ channels, of total width $4d$. We recall the actions explicitly.
 
 \begin{itemize}
 \item Write $P_0=C_q\otimes H_\ell\otimes F+I_q\otimes T_\ell\otimes F$ with the skew conference, symmetric Hadamard matrix and skew weighing matrix from [Y, Lemma 3.1]. The summands have disjoint supports and anticommute. Their weights are $(q-1)L$ and $L-k$, totaling $n-1$. The first matrix is $\left(\begin{smallmatrix}P_0&I\\I&P_0\end{smallmatrix}\right)$ since $P_0$ is skew. On its final tag factor $J=\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)$ anticommutes with $F$, hence its extension $J_0$ anticommutes with $P_0$. Use $S_1=\operatorname{diag}(J_0,-J_0)$ and $T_1=-S_1$. Pair the copies. For both $S_2,T_2$ use $J$ on a copy pair times the interchange of the two halves within a copy. That interchange commutes with the first matrix and anticommutes with the sign pattern of the first switch. Its label action is $\tau$, including on the aligned shared labels.
-\item In the second matrix let $J_p$ be the skew Paley permutation anticommuting with the symmetric conference $C_p$ of [Y, \S{}4.4]. With identities understood on unused coordinates put
+\item In the second matrix let $J_p$ be the skew Paley permutation anticommuting with the symmetric conference $C_p$ of [Y, \ensuremath{\S}4.4]. With identities understood on unused coordinates put
 \end{itemize}
 \[
  D_0=\begin{pmatrix}P_x&0\\0&P_x\end{pmatrix},\qquad
  D_1=\begin{pmatrix}P_y&P_z\\P_z&-P_y\end{pmatrix},\quad
  U=C_p\otimes I_{2d},\quad V=I\otimes D_0+J_p\otimes D_1 .
 \]
-The symmetric channel matrices commute and $D_0^2+D_1^2=kI$. Thus the block $V'$ of [Y, \S{}4.4] equals $V$ because it transposes only the channel matrices. The full transpose is $V^t=I\otimes D_0-J_p\otimes D_1$, which need not equal $V$. Thus $VV^t=V^tV=kI$, $UV^t=VU$, and the matrix $\left(\begin{smallmatrix}U&V\\V&-U\end{smallmatrix}\right)$ has weight $n=p+k$. For the first switch use the same diagonal formula with $J_0=J_p\otimes I_{2d}$. It anticommutes with $U$ and commutes with $V$. For the second use $S_2=J\otimes I$, $T_2=-S_2$ on the two halves. Direct block multiplication verifies (1). Use identical labels on corresponding channels of the two sides.
+The symmetric channel matrices commute and $D_0^2+D_1^2=kI$. Thus the block $V'$ of [Y, \ensuremath{\S}4.4] equals $V$ because it transposes only the channel matrices. The full transpose is $V^t=I\otimes D_0-J_p\otimes D_1$, which need not equal $V$. Thus $VV^t=V^tV=kI$, $UV^t=VU$, and the matrix $\left(\begin{smallmatrix}U&V\\V&-U\end{smallmatrix}\right)$ has weight $n=p+k$. For the first switch use the same diagonal formula with $J_0=J_p\otimes I_{2d}$. It anticommutes with $U$ and commutes with $V$. For the second use $S_2=J\otimes I$, $T_2=-S_2$ on the two halves. Direct block multiplication verifies (1). Use identical labels on corresponding channels of the two sides.
 
 The two halves of each first matrix have labels $A\cup E,A'\cup E$ respectively, aligned at corresponding positions. The dense block misses its own pair, so an identity entry on a shared label never duplicates a hit. Across the first matrices there are $2d$ columns per side-specific label and $4d$ per shared label. The second matrix adds $2d$ per side-specific label and none on $E$. Hence the total order is $8nd$ and all labels have width $4d$.
 
@@ -136,7 +136,7 @@ For either an ordinary or the exceptional sparse group, write its positions as $
  (s,\delta)\longmapsto
  \big(s+b b_*+[\textstyle\sum_i z_i]_{b_*},\delta\big)
 \]
-with brackets giving the least nonnegative residue. Reduce the translated position in its own group. The dense omitted label is the label at the source index. The tag is independent of the offset, and the two bit intervals are disjoint even after common translation. At a given destination bit and tag only one factor coordinate can vary. This is the distinctness argument of [Y, \S{}4.4].
+with brackets giving the least nonnegative residue. Reduce the translated position in its own group. The dense omitted label is the label at the source index. The tag is independent of the offset, and the two bit intervals are disjoint even after common translation. At a given destination bit and tag only one factor coordinate can vary. This is the distinctness argument of [Y, \ensuremath{\S}4.4].
 
 \begin{enumerate}
 \item For each source bit, a source row has $a$ sparse hits of its own tag and $c$ of the other. For any fixed destination label the counts from all source rows of a specified bit and tag are $da$ or $dc$ accordingly. Indeed for every allowed edge of channels the source position is uniquely determined by the destination label.
@@ -153,7 +153,7 @@ Here $\sigma$ permutes both indices. Indeed $|V|$ is symmetric. The two same-bit
 
 All count vectors are integral until reduced modulo two. The norm is the sum of absolute coefficients. A point or pair degree sums coefficients over sets containing it. For arrays with a marker, these degrees are taken after summing over markers unless specified otherwise. The pair graph has the distinct pairs of odd degree as edges.
 
-We use the following consequences of [Y, \S{}\S{}5--7].
+We use the following consequences of [Y, \ensuremath{\S}\ensuremath{\S}5--7].
 
 \begin{itemize}
 \item On $k$-sets, a rectangle is the signed difference
@@ -170,10 +170,10 @@ where $|U|=k-2$ and the four displayed points are distinct outside $U$. It has t
 \]
 with $|S|=k$ in the unprimed group and $b$ in its primed mate. The second set is the complement of the first. Let $f(S,b)$ be the first count minus the second, and $f'$ the reverse-side array. Write $C(h)_{Xb}=\sum_{S\ni X}h(S,b)$. \textbf{Lemma 2.1 (two arrays of corrections).} In one ordinary group let $h,h'$ be integral arrays in the two directions, of combined norm $N$. Suppose that (i) each array sums to zero at every marker, (ii) after summing over markers, each array has zero point degrees and even pair degrees, and (iii) $C(h)=C(h')^t$. Then one can add $h,h'$ simultaneously to the two difference arrays using $O(k^3N)$ copies of [Y, (6.3)]. Different ordinary groups can be treated independently in the same copies, at the maximum cost over the groups. Each copy has width $2b_Y$, $b_Y=8B\,\operatorname{lcm}(\ell,j)\ll BL^2$, and $O(b_Y L)$ exceptional rows seeing one full ordinary side.
 
-\textbf{Proof.} We give the argument of [Y, \S{}6.5] for the stated hypotheses. Expand the zero-margin mixed matrix in rooted rank-one differences of standard basis vectors, at most $kN$ signed terms. The joint moves of \S{}6.4(1) remove both mixed tables, preserving the vectors summed over markers. The remaining norm is $O(kN)$. Decompose each marker into rectangles by Lemma 5.1(i), then move them to one marker by \S{}6.4(2). The vector there is the original marker sum, of norm at most $N$. Lemma 5.1(ii) and \S{}6.4(3) finish. Reversing the target sign gives addition instead of cancellation. [Y, \S{}5.1] realizes both signs with actual positive copies. The untouched labelling contributes zero on extra groups. $\square$
+\textbf{Proof.} We give the argument of [Y, \ensuremath{\S}6.5] for the stated hypotheses. Expand the zero-margin mixed matrix in rooted rank-one differences of standard basis vectors, at most $kN$ signed terms. The joint moves of \ensuremath{\S}6.4(1) remove both mixed tables, preserving the vectors summed over markers. The remaining norm is $O(kN)$. Decompose each marker into rectangles by Lemma 5.1(i), then move them to one marker by \ensuremath{\S}6.4(2). The vector there is the original marker sum, of norm at most $N$. Lemma 5.1(ii) and \ensuremath{\S}6.4(3) finish. Reversing the target sign gives addition instead of cancellation. [Y, \ensuremath{\S}5.1] realizes both signs with actual positive copies. The untouched labelling contributes zero on extra groups. $\square$
 
 \begin{itemize}
-\item For the final correction, counts on full patterns are taken modulo $e_S+e_{S^c}=0$. In this quotient [Y, \S{}\S{}5.1, 7.2] realizes either sign of a doubled rectangle or third difference on $n$-sets with a bounded number of units of width $4B$. This also applies after adjoining a common set to lift differences on smaller subsets. Zero in the quotient means exactly equal counts on each complementary pair.
+\item For the final correction, counts on full patterns are taken modulo $e_S+e_{S^c}=0$. In this quotient [Y, \ensuremath{\S}\ensuremath{\S}5.1, 7.2] realizes either sign of a doubled rectangle or third difference on $n$-sets with a bounded number of units of width $4B$. This also applies after adjoining a common set to lift differences on smaller subsets. Zero in the quotient means exactly equal counts on each complementary pair.
 \end{itemize}
 
 \textbf{Graph lemma.} A simple graph of even degrees and even edge count on $h$ vertices is a sum modulo two of $O(h^2)$ four-cycles. If a graph $D_*$ on tag pairs has even degrees, is invariant under $\sigma$, has no edge $\{x,\sigma x\}$ and evenly many edges with both tags zero, then
@@ -191,13 +191,13 @@ It follows that a vector with pair graph $D_*$ as in the second assertion can ha
 \setcounter{section}{4}
 \section{Ordinary correction}
 
-Fix one group and identify the sides. The initial arrays satisfy $f=f'$ by $\tau$, are $\sigma$-invariant, and have the properties in [Y, \S{}4.5]. In particular marker totals and point degrees vanish and pair degrees are even. The latter also follows from the factor $2d$ on the first matrices and even intersections of distinct orthogonal sparse columns on the second, summing over labels. We seek $h,h'$ allowed by \S{}4 with
+Fix one group and identify the sides. The initial arrays satisfy $f=f'$ by $\tau$, are $\sigma$-invariant, and have the properties in [Y, \ensuremath{\S}4.5]. In particular marker totals and point degrees vanish and pair degrees are even. The latter also follows from the factor $2d$ on the first matrices and even intersections of distinct orthogonal sparse columns on the second, summing over labels. We seek $h,h'$ allowed by \ensuremath{\S}4 with
 \begin{equation*}
               (1+\sigma)(h+h')=f.                                    \tag{2}
 \end{equation*}
 The four translates of $(-h,-h')$ then remove both arrays, since $\tau$ interchanges the two.
 
-\textbf{A mixed matrix for one representative.} Let $Z_{Xb}$ be the omission indicator for destination $X$ at marker $b$ in one first matrix. It is symmetric, with $t$ omissions of each tag in every row and column, because the dense support in the group is a symmetric array of full two-by-two blocks of row weight $L-k$. By \S{}3.2
+\textbf{A mixed matrix for one representative.} Let $Z_{Xb}$ be the omission indicator for destination $X$ at marker $b$ in one first matrix. It is symmetric, with $t$ omissions of each tag in every row and column, because the dense support in the group is a symmetric array of full two-by-two blocks of row weight $L-k$. By \ensuremath{\S}3.2
 \[
  C(f)=2dZ-R_0-R_1=M_0+M_0^t,\qquad M_0=dZ-R_0.
 \]
@@ -207,7 +207,7 @@ The matrix $M_0$ is $\sigma$-invariant with zero margins. Keep just its tag-zero
 \]
 both have zero margins, $(1+\sigma)N=M_0$ and $(1+\sigma)F_0=C(f)$. Both norms are $O(dL^2)$. This choice enforces an even diagonal on $F_0$ without a further divisibility assumption.
 
-**An array for $F_0$.** Keep just the tag-zero marker columns of $f$ to form $h_0$, so $(1+\sigma)h_0=f$. Its point degrees are $2d(t-a)$ and $2d(t-c)$. The degree of a mate pair is even by the factor $2d$ and \S{}3.2(2) summed over two source bits. The signed count of tag-zero pairs is
+**An array for $F_0$.** Keep just the tag-zero marker columns of $f$ to form $h_0$, so $(1+\sigma)h_0=f$. Its point degrees are $2d(t-a)$ and $2d(t-c)$. The degree of a mate pair is even by the factor $2d$ and \ensuremath{\S}3.2(2) summed over two source bits. The signed count of tag-zero pairs is
 \[
  2d\ell\left(\binom t2-\binom a2\right),
 \]
@@ -223,7 +223,7 @@ under $1-\sigma$. The total of $w$ is zero. Its tag-zero degree sum is $-d\ell(t
 
 \textbf{Separating the directions.} Realize $N$ by an array $h$ of zero marker totals. Its point degrees are zero by the row sums. Its pair graph has even degrees and an even number of edges, since the total coefficient times $\binom k2$ is zero. Remove the graph by ordinary rectangles at a marker, preserving $N$. Put $h'=h_*-h$. It has mixed table $N^t$, and all other conditions follow by subtraction. This proves (2). The table realizations and $O(L^2)$ rectangles have cost $O(dL^2)$ in array norm.
 
-By \S{}4 the negatives can be inserted simultaneously in all groups using $O(dL^5)$ representative copies of [Y, (6.3)]. Include the other three translates of each. Ordinary counts are now balanced.
+By \ensuremath{\S}4 the negatives can be inserted simultaneously in all groups using $O(dL^5)$ representative copies of [Y, (6.3)]. Include the other three translates of each. Ordinary counts are now balanced.
 
 
 \setcounter{section}{5}
@@ -234,7 +234,7 @@ Put $A_*=A\setminus A_0$ and $\Omega=A_0\cup A'_0\cup E$, of size $2v$. Orient e
                      \mathcal N=(1+\sigma)(1-\rho).
 \]
 
-\textbf{Projection check.} Let $\zeta$ be the oriented vector of the initial exceptional rows. Let $h_c$ denote the analogous vector of just the representative copies used in \S{}5 before the other three translates. Both vectors have total and point degrees zero and even pair degrees.
+\textbf{Projection check.} Let $\zeta$ be the oriented vector of the initial exceptional rows. Let $h_c$ denote the analogous vector of just the representative copies used in \ensuremath{\S}5 before the other three translates. Both vectors have total and point degrees zero and even pair degrees.
 
 Indeed, consider all rows in either collection separately. Each label occurs in half the rows by column weights and distinctness. Every two labels occur together an even number of times by column orthogonality. Both orders are divisible by four. Orient on a fixed ordinary label $o\in A_*$, keeping a pattern if it contains $o$ and subtracting its complement otherwise. The total is zero. The oriented point degree at $x$ is the number seeing both $x,o$ minus the number seeing neither, hence zero. For distinct exceptional $x,y$ the oriented pair degree modulo two is the sum over rows of
 \[
@@ -272,13 +272,13 @@ second, primed & $c-j$ & $a-j$ & $0$ & $-1$ & $-j$ & $-j$ \\
 \end{tabular}
 \end{center}
 
-For the first matrix each dense hit takes both tags and the identity supplies a missed position of the source tag. For the second, one dense label is omitted per row and \S{}3.2(1) gives the sparse columns. Complementation subtracts the number of selected rows from each original degree on a negative line. The sums on $A_0$ are $d(c-1-t)$ and its negative. Those on $A'_0$ are opposite to the corresponding sums on $A_0$, and both sums on $E$ vanish.
+For the first matrix each dense hit takes both tags and the identity supplies a missed position of the source tag. For the second, one dense label is omitted per row and \ensuremath{\S}3.2(1) gives the sparse columns. Complementation subtracts the number of selected rows from each original degree on a negative line. The sums on $A_0$ are $d(c-1-t)$ and its negative. Those on $A'_0$ are opposite to the corresponding sums on $A_0$, and both sums on $E$ vanish.
 
 For the two members of any mate pair in $A_0$ the pair degree is
 \[
  d(\ell-t)-d(\ell-1)+d(j-1)-[d(j-k)+I]=d(k-t)-I,
 \]
-where $I$ counts simultaneous sparse hits by the selected primed rows before complementation. The bracket follows by inclusion-exclusion. On $A'_0$ the degree is $-dt+I'$ with the opposite simultaneous count. Both are even by \S{}3.2(2) and odd $d$. On $E$ the degree is $d(\ell-t-(t-1)-j)=0$. Here the first identity supplies just one member of a missed pair, reducing the number of rows missing both in the primed selection by one per copy.
+where $I$ counts simultaneous sparse hits by the selected primed rows before complementation. The bracket follows by inclusion-exclusion. On $A'_0$ the degree is $-dt+I'$ with the opposite simultaneous count. Both are even by \ensuremath{\S}3.2(2) and odd $d$. On $E$ the degree is $d(\ell-t-(t-1)-j)=0$. Here the first identity supplies just one member of a missed pair, reducing the number of rows missing both in the primed selection by one per copy.
 
 The signed count of pairs of tag-zero points is zero. Both positive and complemented negative first rows contain $\ell-t+1$ such points, since $v-(\ell-t)=\ell-t+1$. The analogous second counts are $j-1+a=v-(j+c)$. The counts of rows on each side match.
 
@@ -294,7 +294,7 @@ Write $T$ for the unsigned first dense support inside the completed exceptional 
 \begin{itemize}
 \item On two distinct labels of $E$, the first positive incidences are the corresponding columns of $T+I_L$ and the negative incidences are their complements. Equal column weights and even length cancel the two intersections. The second negative rows all see both after complementation, in number $2dj$, and no second positive rows see them.
 \item For $x\in A_0,z\in E$, the first positive intersection has parity $T_{zx}$ because the $T$-column intersections are even. The negative one is $L-(L-k+1)-(1-T_{xz})$, of the same parity. The second contribution is $2dj-dk$, even. The primed case follows by $\tau$.
-\item For $x\in A_0,y\in A'_0$, the first positive and negative intersections are $T_{yx}$ and $k-(1-T_{xy})$, respectively. Thus the combined parity is $d\bmod2$. In the second positive rows the count is $dk-R_0(y,x)$, subtracting the dense omission. In the complemented negative rows it is $d-R_1(x,y)$, counting the omissions of $y$ that avoid $x$ in the sparse part. The two sparse entries agree by \S{}3.2(3), so the total over both matrix types is even.
+\item For $x\in A_0,y\in A'_0$, the first positive and negative intersections are $T_{yx}$ and $k-(1-T_{xy})$, respectively. Thus the combined parity is $d\bmod2$. In the second positive rows the count is $dk-R_0(y,x)$, subtracting the dense omission. In the complemented negative rows it is $d-R_1(x,y)$, counting the omissions of $y$ that avoid $x$ in the sparse part. The two sparse entries agree by \ensuremath{\S}3.2(3), so the total over both matrix types is even.
 \item Within $A_0$, the first positive counts are even by duplication. The first negative and second positive counts are $d(L-2)$ and $d(2j-2)$ respectively. In the second negative counts, complementation does not affect parity because there are $2dj$ rows and each column has $dk$ hits. Thus the restriction $D_A$ of $D_*$ to $A_0$ is the sparse pair graph from source bit one on both tags. Its number of edges at tag zero is congruent to
 \end{itemize}
 \[
@@ -311,7 +311,7 @@ The graph lemma gives $D_A=(1+\sigma)F_A$ with $F_A$ of even degrees and even si
 
 Represent $F_*$ by a sum $w_F$ of rectangles on $v$-sets of $\Omega$. Add $(1+\rho)w_F$ to $h_1$. This preserves (3) because $(1-\rho)(1+\rho)=0$. Mass and point degrees stay zero. The change of graph is $(1+\tau)F_*$, whose image by $1+\sigma$ is $D_A+\tau D_A=D_*$. Hence the new graph is $\sigma$-invariant. It has no mate edges since $\tau$ fixes $E$ pointwise, and its tag-zero edge count is even since $\tau$ preserves the tags. Its degrees are even. Apply the graph lemma a final time, adding $(1-\sigma)$ times rectangles to remove it. The resulting $h$ proves (3), with the claimed norm since both graph steps use $O(L^2)$ rectangles.
 
-Now apply [Y, Lemma 5.1(ii)] to $-(h+h_c)$ on $\Omega$. Adjoin $A_*$ to every background, making the sets of size $n$ since $|A_*|=n-v$. Realize the differences by [Y, \S{}7.2] in the quotient by balanced counts. Include all four translates. On the target vectors these translates act after orientation by $\mathcal N$, so their combined class cancels $\zeta+\mathcal N h_c$. This reasoning requires no choice of exceptional support for every individual row of a realizing unit. Relabelling acts on the quotient itself. The full collection is now balanced, with actual nonnegative counts.
+Now apply [Y, Lemma 5.1(ii)] to $-(h+h_c)$ on $\Omega$. Adjoin $A_*$ to every background, making the sets of size $n$ since $|A_*|=n-v$. Realize the differences by [Y, \ensuremath{\S}7.2] in the quotient by balanced counts. Include all four translates. On the target vectors these translates act after orientation by $\mathcal N$, so their combined class cancels $\zeta+\mathcal N h_c$. This reasoning requires no choice of exceptional support for every individual row of a realizing unit. Relabelling acts on the quotient itself. The full collection is now balanced, with actual nonnegative counts.
 
 
 \setcounter{section}{6}
@@ -328,7 +328,7 @@ Counting all four translates, the width before folding is
 \]
 by $d\ll L^3$. The bound costs no factor $q$ from the number of groups.
 
-Choose $0\le i<B$ with $id'\equiv r\bmod B$. For $r\ge CB^3L^{14}$ with $C$ sufficiently large, $r-id'\ge0$. Use $i$ copies of the full construction. The unexchanged cycle [Y, \S{}7.2, (7.2)] has weight $n$, width $B$ and balanced patterns. Use $(r-id')/B$ groups of four translates of that cycle to reach width $4r$. The two switches still satisfy (1).
+Choose $0\le i<B$ with $id'\equiv r\bmod B$. For $r\ge CB^3L^{14}$ with $C$ sufficiently large, $r-id'\ge0$. Use $i$ copies of the full construction. The unexchanged cycle [Y, \ensuremath{\S}7.2, (7.2)] has weight $n$, width $B$ and balanced patterns. Use $(r-id')/B$ groups of four translates of that cycle to reach width $4r$. The two switches still satisfy (1).
 
 \textbf{Equivariant matching.} Let $\mathcal G$ be the unsigned row group of order four. It acts freely on rows by the square relations in (1), and it acts on patterns through $\sigma,\tau$. If some group element sends a pattern to its complement, pair rows with their images under that element throughout that orbit of patterns. Commutativity and exponent two make this consistent. Otherwise complementary patterns have disjoint orbits. Choose one complementary pair of classes. Their stabilizers agree and act freely on the rows. Equal class sizes give equal numbers of stabilizer orbits. Match these orbits by an equivariant bijection and transport the bijection to all other classes. This proves existence of the required matching even when some patterns have stabilizers.
 
@@ -341,14 +341,14 @@ On a free orbit of labels choose a signed coordinate basis on one class and tran
 \setcounter{section}{7}
 \section{A six-dimensional construction for the missing gaps}
 
-Taking a larger power of two in the divisor selection of [F2, \S{}4] can improve individual residue classes, but one loss persists. When $m=nr\equiv5\bmod8$ and $r\equiv1\bmod8$, the constraint $k\equiv1-n\bmod M$ below forces valuation two. Precisely the class $n\equiv5\bmod32$ gives odd part seven modulo eight. Every lift of that class to a higher power remains forbidden. We instead arrange for the gap to have an odd prime factor whose removal makes the remaining gap a sum of three squares.
+Taking a larger power of two in the divisor selection of [F2, \ensuremath{\S}4] can improve individual residue classes, but one loss persists. When $m=nr\equiv5\bmod8$ and $r\equiv1\bmod8$, the constraint $k\equiv1-n\bmod M$ below forces valuation two. Precisely the class $n\equiv5\bmod32$ gives odd part seven modulo eight. Every lift of that class to a higher power remains forbidden. We instead arrange for the gap to have an odd prime factor whose removal makes the remaining gap a sum of three squares.
 
-Consider the hypotheses of \S{}3 with the three-square condition replaced by
+Consider the hypotheses of \ensuremath{\S}3 with the three-square condition replaced by
 \[
  k=4^a(8b+7),\quad a\ge1,\qquad \lambda\mid k,\quad
  \lambda\equiv5\bmod8\text{ prime}.
 \]
-For instance $60=4\cdot15$ is forbidden, but $60/5=2^2+2^2+4\cdot1^2$. The example $28=4\cdot7$ shows that the extra prime factor is a substantive condition. We select the gap in \S{}9. Since $\lambda^{-1}\equiv5\bmod8$, the odd part of $k/\lambda$ is $3\bmod8$. By the three-square theorem and reduction modulo four, and by the two-square theorem for $\lambda$, write
+For instance $60=4\cdot15$ is forbidden, but $60/5=2^2+2^2+4\cdot1^2$. The example $28=4\cdot7$ shows that the extra prime factor is a substantive condition. We select the gap in \ensuremath{\S}9. Since $\lambda^{-1}\equiv5\bmod8$, the odd part of $k/\lambda$ is $3\bmod8$. By the three-square theorem and reduction modulo four, and by the two-square theorem for $\lambda$, write
 \[
  \lambda=\alpha^2+\beta^2,\qquad k/\lambda=x^2+y^2+4z^2,
  \qquad x,y\text{ even}.
@@ -381,14 +381,14 @@ The order is $2d$ with $d=3b_\alpha b_\beta b_xb_yb_z$ odd. By (4), $d\le j b_*^
  a_0=\alpha^2x^2+\beta^2(y^2+4z^2),\qquad
  c_0=\beta^2x^2+\alpha^2(y^2+4z^2).
 \]
-Both are even, as is $t=k/2$. In \S{}\S{}3--7 use these as $a,c$.
+Both are even, as is $t=k/2$. In \ensuremath{\S}\ensuremath{\S}3--7 use these as $a,c$.
 
 \textbf{Verification of the label conditions.} Use the halves $0,1,2$ and $3,4,5$ of the six-dimensional index $h$ for the bit. For channel coordinates $s_i$ in their natural ranges starting at zero take the offset
 \[
  \big((h b_\alpha+s_\alpha)b_\beta+s_\beta\big)b_*+
           [s_x+s_y+s_z]_{b_*}.
 \]
-It is independent of tag, and lies in an interval of length at most $j$. Translate the physical position modulo the group length in pairs as in \S{}3.2.
+It is independent of tag, and lies in an interval of length at most $j$. Translate the physical position modulo the group length in pairs as in \ensuremath{\S}3.2.
 
 \begin{itemize}
 \item At fixed destination tag and $h$, exactly one of the three block supports is relevant. At most one small coordinate ($\alpha$ or $\beta$) and one large coordinate ($x,y$ or $z$) vary, and the offset distinguishes all resulting destinations. Each permitted channel edge has a unique physical source position for any prescribed target position. This gives the required label distinctness and the column counts $da_0,dc_0$ from each bit and specified tag.
@@ -402,12 +402,12 @@ There is one block of each of the first two types and four of the third in that 
 \item The support is symmetric in source and destination. Within each bit the two diagonal blocks have identical unsigned support after translating $h$ by three, and that change adds a constant offset absorbed into the physical position. Thus $R_1=R_0^t$ by transposing the cross-bit terms. Simultaneous tag reversal preserves both tables.
 \end{itemize}
 
-These are all three incidence facts of \S{}3.2. Here same-tag edges may change the bit. The argument for simultaneous hits above replaces the bit-preservation argument in \S{}3.2(2). The corrections in \S{}\S{}5--6 use only the counts indexed by the source bit and the transpose relation. Since $D_0,D_1$ are symmetric and commute, the second weighing matrix and both signed switches in \S{}3.1 work unchanged. The first matrices need just the same odd $d$ and the specified weights. The ordinary correction, exceptional correction, width estimate, equivariant matching and fill in \S{}\S{}4--7 therefore give the conclusion of Lemma 2 under (4).
+These are all three incidence facts of \ensuremath{\S}3.2. Here same-tag edges may change the bit. The argument for simultaneous hits above replaces the bit-preservation argument in \ensuremath{\S}3.2(2). The corrections in \ensuremath{\S}\ensuremath{\S}5--6 use only the counts indexed by the source bit and the transpose relation. Since $D_0,D_1$ are symmetric and commute, the second weighing matrix and both signed switches in \ensuremath{\S}3.1 work unchanged. The first matrices need just the same odd $d$ and the specified weights. The ordinary correction, exceptional correction, width estimate, equivariant matching and fill in \ensuremath{\S}\ensuremath{\S}4--7 therefore give the conclusion of Lemma 2 under (4).
 
 \setcounter{section}{8}
 \section{Placing the extra divisor in the gap}
 
-For the rest of the paper $L=\log X$, and the group length of \S{}\S{}3--8 is denoted by $L_g$. Let $X\le m<2X$ with $m$ odd. Take the packets of [Y, \S{}2] through $8X$ and the same $B,g,G,D,M$ as in \S{}3, with $M=(\log L)^{o(1)}$. Use dyadic scales
+For the rest of the paper $L=\log X$, and the group length of \ensuremath{\S}\ensuremath{\S}3--8 is denoted by $L_g$. Let $X\le m<2X$ with $m$ odd. Take the packets of [Y, \ensuremath{\S}2] through $8X$ and the same $B,g,G,D,M$ as in \ensuremath{\S}3, with $M=(\log L)^{o(1)}$. Use dyadic scales
 \[
  L^{10000}\le R,\quad 2R\le X^{1/10},\qquad
  N_R=X/R,\quad Y_R=R^{1/100},\quad H_R=\lfloor Y_R/L^4\rfloor.
@@ -443,7 +443,7 @@ Choose one for this block and dyadic class. At most $O(\epsilon_\lambda H+W)$ in
  f_{\lambda,b}(n)=\frac{\Phi}{H}
  \sum_{\substack{p\in I_s\ {\rm prime}\\p\equiv2n-1\bmod M\\p\equiv b\bmod\lambda}}\log p .
 \]
-Define $F_{\lambda,b}$ by inserting the factor $\rho^{-1}\sum_{e\in\mathcal E}1_{e\mid2n-1-p}$ inside the sum. The replacement estimate of [Y, Lemma 9.1] in the form [F1, \S{}5.2] gives
+Define $F_{\lambda,b}$ by inserting the factor $\rho^{-1}\sum_{e\in\mathcal E}1_{e\mid2n-1-p}$ inside the sum. The replacement estimate of [Y, Lemma 9.1] in the form [F1, \ensuremath{\S}5.2] gives
 \begin{equation*}
  \frac1N\sum_{N/2\le n\le2N}|F_{\lambda,b}(n)-f_{\lambda,b}(n)|^2
  \ll\frac{\Phi^2L^2Y}{\rho^2 H^{3/2}}\ll L^{-38}.       \tag{7}
@@ -475,26 +475,26 @@ Thus $u$ and $L_g-u$ exceed $8gG^2$ and $L_g\ge\max(100k,u(\log u)^3)$ for large
 \[
  CB^3L_g^{14}\le CB^3(2D)^{14}R^{14/100}=R^{14/100+o(1)}<r .
 \]
-If $k$ is a sum of three squares use Lemma 2. In the remaining case $k$ is even, so Legendre's theorem gives the forbidden form of \S{}8 with $a\ge1$, and $\lambda\mid k$ by (5). Check (4) using [Y, Lemma 4.1],
+If $k$ is a sum of three squares use Lemma 2. In the remaining case $k$ is even, so Legendre's theorem gives the forbidden form of \ensuremath{\S}8 with $a\ge1$, and $\lambda\mid k$ by (5). Check (4) using [Y, Lemma 4.1],
 \[
  b_\alpha b_\beta\ll\lambda^2(1+\log\lambda)^2,\qquad
  b_*\ll (k/\lambda)(1+\log k).
 \]
-These bounds include zero factors. Thus $6b_\alpha b_\beta b_*\ll kL^{7/2}(1+\log L)^2=o(L_g)$ by $\log k\ll L$ and $\lambda\le2L^{5/2}$. This fits in $j=L_g/2-u$, completing the proof by \S{}8. $\square$
+These bounds include zero factors. Thus $6b_\alpha b_\beta b_*\ll kL^{7/2}(1+\log L)^2=o(L_g)$ by $\log k\ll L$ and $\lambda\le2L^{5/2}$. This fits in $j=L_g/2-u$, completing the proof by \ensuremath{\S}8. $\square$
 
 Summed over all candidate primes $r$ on the grid, the exceptional pairs $(m,r)$ of Lemma 3 cost at most $O(XL^{-3/2+o(1)})$ even before imposing primality on a linear form in $m$. Indeed $N_R\le2X/r$ and $\sum_r 1/r=O(\log L)$. This fits both theorems.
 
 \setcounter{section}{9}
 \section{Divisors and the reduction to a second moment}
 
-For Theorem 1 restrict to Young's original scales $\exp(L^{9/10})\le R$, $2R\le X^{1/10}$. These lie in \S{}9's grid for sufficiently large $X$. A divisor $R<r\le 2R$ with $Q(2r)$ and $f_R(m/r)\ge1/2$ suffices by Lemma 3 and its corollary, outside the exceptional pairs already counted. We will first use only filling primes congruent to one modulo $M$ and then enlarge their supply using the first pass.
+For Theorem 1 restrict to Young's original scales $\exp(L^{9/10})\le R$, $2R\le X^{1/10}$. These lie in \ensuremath{\S}9's grid for sufficiently large $X$. A divisor $R<r\le 2R$ with $Q(2r)$ and $f_R(m/r)\ge1/2$ suffices by Lemma 3 and its corollary, outside the exceptional pairs already counted. We will first use only filling primes congruent to one modulo $M$ and then enlarge their supply using the first pass.
 
 Let $C$ be either $M$ or 8 and $\mathcal P_R$ all primes in $(R,2R]$ congruent to $1\bmod C$. Write
 \[
  \mu=\sum_R\sum_{r\in\mathcal P_R}1/r
        =\frac{(1/10)\log L+O(1)}{\varphi(C)}
 \]
-by Siegel--Walfisz and partial summation as in [Y, \S{}11]. Consider both the odd integers in the block and those with $Am+1$ prime for a power of two $2\le A\le L^3$. Write $\mathcal X=X$ for the former and $\mathcal X=X/L$ for the latter.
+by Siegel--Walfisz and partial summation as in [Y, \ensuremath{\S}11]. Consider both the odd integers in the block and those with $Am+1$ prime for a power of two $2\le A\le L^3$. Write $\mathcal X=X$ for the former and $\mathcal X=X/L$ for the latter.
 
 For any fixed subset of these divisors with reciprocal sum $\mu'\asymp\mu$, all but $O(\mathcal X/\mu)$ targets have at least $\mu'/2$ divisors in the subset. For integers count odd multiples of each prime and product of two distinct primes, with error $O(1)$ each. For the prime sample, divisibility by such a product $d$ (including a single prime or 1) cuts out the reduced class $P\equiv1+Ad\bmod 2Ad$, since $P=Am+1$ and $m$ is odd. The principal count is
 \[
@@ -602,7 +602,7 @@ Fix a large constant $B_1$ and $Q=L^{B_1}$. The part of (11) with $q\le Q$ has a
 \]
 It equals $u_r(k)$ at $y=rk$ on the chosen classes. Uniformly for any interval $I$, $\int_I G_*(y)\,dy\ll_J N_S L^{-J}$ for every fixed $J$, since consecutive full blocks give a single prime interval to which Siegel--Walfisz applies and the two partial blocks cost $O(H_S ML)$. The sup norm is $O(ML)$.
 
-\textbf{Lemma 5 (prime sum in an enlarged progression).} On the scales of \S{}10, uniformly for $1\le q\le L^{B_1}$, every reduced class $\gamma\bmod qM$, each fixed $J>0$ and $L^{J+12}\le|\xi|\le X^2$, one has
+\textbf{Lemma 5 (prime sum in an enlarged progression).} On the scales of \ensuremath{\S}10, uniformly for $1\le q\le L^{B_1}$, every reduced class $\gamma\bmod qM$, each fixed $J>0$ and $L^{J+12}\le|\xi|\le X^2$, one has
 \[
  \sum_{\substack{R<r\le2R\ {\rm prime}\\r\equiv\gamma\bmod qM}} r^{i\xi}
                  \ll_{J,B_1} R L^{-J}.
@@ -675,16 +675,16 @@ For prime targets $P\le x$, discard $2^\nu>(\log x)^2$ at cost $O(x/(\log x)^2)$
 \]
 Indeed throughout the grid $\log\log r$ is between $(9/10)\log L$ and $\log L$ up to bounded endpoint errors. The $o(1)$ in the first-pass error can be taken uniform throughout this range, since the lower endpoint tends to infinity. By partial summation the first-pass bound costs at most $(\log L)^{-1+o(1)}$ times $O(\log L)$, including the endpoints.
 
-An arbitrary deletion could destroy cancellation in the separated estimate. We apply (8) \textbf{before deletion}. By the last bound of \S{}11 the deleted part alone has second moment $O(\mathcal X(\eta+\eta^2))$ on the sample, using $\beta\gg L$ for primes. This is $O(\mathcal X\mu)$ since $\eta\ll(\log L)^{o(1)}$. The squared triangle inequality therefore gives (8) on the retained set as well. Its reciprocal mass is $\mu'=\mu-\eta\sim\mu$. Use the divisor count of \S{}10 directly on that subset. Outside $O(\mathcal X/\mu)$ exceptions the retained count is at least $\mu'/2$ and the retained centered sum is at most $\mu'/8$ in absolute value. Repeat Lemma 3 and its corollary and the dyadic summation. For the integer sample discard $m\le\sqrt x$ and sum directly over the remaining blocks.
+An arbitrary deletion could destroy cancellation in the separated estimate. We apply (8) \textbf{before deletion}. By the last bound of \ensuremath{\S}11 the deleted part alone has second moment $O(\mathcal X(\eta+\eta^2))$ on the sample, using $\beta\gg L$ for primes. This is $O(\mathcal X\mu)$ since $\eta\ll(\log L)^{o(1)}$. The squared triangle inequality therefore gives (8) on the retained set as well. Its reciprocal mass is $\mu'=\mu-\eta\sim\mu$. Use the divisor count of \ensuremath{\S}10 directly on that subset. Outside $O(\mathcal X/\mu)$ exceptions the retained count is at least $\mu'/2$ and the retained centered sum is at most $\mu'/8$ in absolute value. Repeat Lemma 3 and its corollary and the dyadic summation. For the integer sample discard $m\le\sqrt x$ and sum directly over the remaining blocks.
 
-This proves the two-switch bounds of Theorem 1. The three real prime orders follow by the corollary in \S{}2. The first pass needed only the finite skew conference and prime transfer, so this use of the prime conclusion to improve the supply of fillers is noncircular. $\square$
+This proves the two-switch bounds of Theorem 1. The three real prime orders follow by the corollary in \ensuremath{\S}2. The first pass needed only the finite skew conference and prime transfer, so this use of the prime conclusion to improve the supply of fillers is noncircular. $\square$
 
 \setcounter{section}{13}
 \section{A faster exceptional bound under (G)}
 
-This proof uses \S{}\S{}2--9 and the dyadic summation of \S{}13. We give the details separately to record which estimates need (G). Use the entire grid of \S{}9 with $R\ge L^{10000}$.
+This proof uses \ensuremath{\S}\ensuremath{\S}2--9 and the dyadic summation of \ensuremath{\S}13. We give the details separately to record which estimates need (G). Use the entire grid of \ensuremath{\S}9 with $R\ge L^{10000}$.
 
-\textbf{Populated intervals.} By [F1, Proposition 2 and \S{}5.1] under (G), the number of $n\in[N/2,2N]$ with $f_R(n)<1/2$ is
+\textbf{Populated intervals.} By [F1, Proposition 2 and \ensuremath{\S}5.1] under (G), the number of $n\in[N/2,2N]$ with $f_R(n)<1/2$ is
 \[
                    O(N\Phi^3 L^{10}/H)=O(N L^{-83}).
 \]
@@ -694,20 +694,20 @@ Indeed if a block $[s,s+H)$ is deficient in one reduced class, for starts from $
 \[
  O\left(\mathcal X\exp\left(-\sum_{r\in\mathcal T}\frac1r\right)\right),
 \]
-where $\mathcal X=X$ for the integer sample, and $\mathcal X=X/L$ if we also require $2^\nu m+1$ prime with $2^\nu\le L^3$. For the prime assertion use [F1, \S{}9.2, equation (10)], which applies to any subset of the extended grid and uses $1/(r-1)$ in the exponential. For the integer assertion use the arithmetic large sieve as in [F2, \S{}4]. At level $l^5$ with $l=\lfloor X^{1/10}\rfloor$ the numerator is $O(X+l^{10})$. The full denominator before truncation is $\prod_{r\in\mathcal T}(1+1/(r-1))$. Under normalized weights a prime enters the product with probability $1/r$. The expected logarithm is at most $\sum_{p\le l}(\log p)/p\le 2\log l$ for large $l$, hence at least $3/5$ of the mass remains at the stated level. This proves the bound.
+where $\mathcal X=X$ for the integer sample, and $\mathcal X=X/L$ if we also require $2^\nu m+1$ prime with $2^\nu\le L^3$. For the prime assertion use [F1, \ensuremath{\S}9.2, equation (10)], which applies to any subset of the extended grid and uses $1/(r-1)$ in the exponential. For the integer assertion use the arithmetic large sieve as in [F2, \ensuremath{\S}4]. At level $l^5$ with $l=\lfloor X^{1/10}\rfloor$ the numerator is $O(X+l^{10})$. The full denominator before truncation is $\prod_{r\in\mathcal T}(1+1/(r-1))$. Under normalized weights a prime enters the product with probability $1/r$. The expected logarithm is at most $\sum_{p\le l}(\log p)/p\le 2\log l$ for large $l$, hence at least $3/5$ of the mass remains at the stated level. This proves the bound.
 
-\textbf{First supply of fillers.} Use primes $1\bmod M$ just on the original scales $\exp(L^{9/10})\le R$, $2R\le X^{1/10}$. They all have $Q(2r)$ by [Y, Lemma 3.1(i)] and [F2, Proposition 9] as in \S{}13. Their reciprocal sum is $(\log L)^{1-o(1)}$ by Siegel--Walfisz. The preceding two bounds therefore give the two-switch assertion at odd parts of prime predecessors with at most
+\textbf{First supply of fillers.} Use primes $1\bmod M$ just on the original scales $\exp(L^{9/10})\le R$, $2R\le X^{1/10}$. They all have $Q(2r)$ by [Y, Lemma 3.1(i)] and [F2, Proposition 9] as in \ensuremath{\S}13. Their reciprocal sum is $(\log L)^{1-o(1)}$ by Siegel--Walfisz. The preceding two bounds therefore give the two-switch assertion at odd parts of prime predecessors with at most
 \[
              O\left(\frac{x}{\log x}
                        \exp(-c\sqrt{\log\log x})\right)
 \]
-exceptions for some $c>0$, after the dyadic summation and valuation cutoff of \S{}13. One switch at a successful predecessor gives $Q(4m)$, hence $Q(2P)$ when $P\equiv1\bmod8$ by [F2, Proposition 9]. The failed primes in this class have finite reciprocal sum by partial summation and convergence of $\int_1^\infty e^{-c\sqrt t}\,dt$.
+exceptions for some $c>0$, after the dyadic summation and valuation cutoff of \ensuremath{\S}13. One switch at a successful predecessor gives $Q(4m)$, hence $Q(2P)$ when $P\equiv1\bmod8$ by [F2, Proposition 9]. The failed primes in this class have finite reciprocal sum by partial summation and convergence of $\int_1^\infty e^{-c\sqrt t}\,dt$.
 
 \textbf{Full supply.} Take every grid prime $r\equiv1\bmod8$ with $Q(2r)$. By partial summation in that fixed progression the reciprocal sum is now at least
 \[
              \tfrac14(\log L-\log\log L)-O(1).
 \]
-The finite reciprocal loss just proved changes only the constant. Applying the divisor bound gives $O(\mathcal X(\log L/L)^{1/4})$ misses. Add the cofactor failures already bounded and sum over dyadic blocks as in \S{}13. The corollary of \S{}2 proves every real order in Theorem 2 for the same successful prime sample. $\square$
+The finite reciprocal loss just proved changes only the constant. Applying the divisor bound gives $O(\mathcal X(\log L/L)^{1/4})$ misses. Add the cofactor failures already bounded and sum over dyadic blocks as in \ensuremath{\S}13. The corollary of \ensuremath{\S}2 proves every real order in Theorem 2 for the same successful prime sample. $\square$
 
 \section*{Scope}
 
