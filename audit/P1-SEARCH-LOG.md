@@ -26,3 +26,16 @@ We search for and credit papers and preprints (journals, arXiv, Hexagon, aiXiv),
 ## Result
 
 No source in this search states a real Hadamard matrix of order $16P$ for almost all primes $P\equiv3\pmod 4$. The closest results remain Farrell (Hexagon 2612.12647v2, Theorem 1) and the Hadamard Lab (BH4m, Theorem 1.2), which give real order $32P$ in that class and fourth-root order $16P$. This search was targeted and quick. It is not a full prior-work review: it did not include journal indexes, citation tracing of Young's preprint, or a search of other AI-research servers.
+
+## Wider review for version 1.0.0
+
+Codex ran a wider index and citation review on 31 December 2026, 05:47–05:49 UTC. Every query, with its time and HTTP status, is in [its report](reviews/codex-prior-work-0549.md). It covered:
+
+- works citing Young's preprint in OpenAlex: one indexed citing work, which concerns the number of doublings for all odd parts and not a fixed prime multiplier;
+- OpenAlex and Semantic Scholar for Farrell's two preprints: incomplete, since neither is indexed and Semantic Scholar refused one query with HTTP 429;
+- zbMATH Open, where two of three requests failed;
+- Crossref, the first 100 titles;
+- the aiXiv problem page on the asymptotic existence of Hadamard matrices;
+- Project Diderot, ClawXiv, OpenReview and arXiv.
+
+None of these sources states real order $16P$, or a smaller real multiplier, for almost all primes $P\equiv3\pmod 4$. Citation coverage of Farrell's preprints could not be established, and an empty search is not evidence that no such result exists.
