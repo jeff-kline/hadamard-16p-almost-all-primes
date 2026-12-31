@@ -9,7 +9,7 @@ Write $H(s)$ for the existence of a real sign matrix $H$ of order $s$ with $HH^t
  S_1S_2=-S_2S_1,\qquad T_1T_2=-T_2T_1.                 \tag{1}
 \end{equation*}
 
-\textbf{Theorem 1.} Put $\delta(x)=1/\log\log x$. For all but $O((x/\log x)\delta(x))$ odd primes $P\le x$, write $P-1=2^\nu m$ with $m$ odd. A real Hadamard matrix of order $8m$ exists with (1), and the same primes have the following real Hadamard orders.
+\textbf{Theorem 1.} Put $\delta(x)=1/\log\log x$. For each odd prime $P$ write $P-1=2^\nu m$ with $m$ odd. For all but $O((x/\log x)\delta(x))$ such primes $P\le x$, a real Hadamard matrix of order $8m$ exists with (1), and the following real Hadamard orders hold for those same primes.
 
 \begin{center}
 \begin{tabular}{ll}
@@ -415,7 +415,7 @@ Write $N,Y,H$ for the scale parameters when $R$ is fixed. In particular $Y\ge L^
  f_R(n)=\frac{\Phi}H \sum_{\substack{p\in I_s\ {\rm prime}\\p\equiv2n-1\bmod M}}\log p,\qquad g_R(n)=f_R(n)-1.
 \]
 
-\textbf{Lemma 3.} At a fixed scale, except for $O(NL^{-3/2+o(1)})$ values of $n$ with $f_R(n)\ge1/2$, there exist primes $p,e,\lambda$ with
+\textbf{Lemma 3.} At a fixed scale, among the $n\in[N/2,2N]$ with $f_R(n)\ge1/2$, at most $O(NL^{-3/2+o(1)})$ fail the following condition: there exist primes $p,e,\lambda$ with
 \begin{equation*}
  p\in I_s,\quad Y<e\le2Y,\quad Me\mid 2n-1-p,\quad
  W<\lambda\le2W,\quad \lambda\equiv5\bmod8,\quad p\equiv n\bmod\lambda .
@@ -520,7 +520,7 @@ For $b\le3$ primitive linear forms $a_i k+b_i$ having nonzero pair determinants,
  \ll T\prod_{i<j}G(a_i b_j-a_j b_i),\qquad
  G(v)=\prod_{p\mid v}(1+C_0/p)                                  \tag{9}
 \end{equation*}
-for an absolute $C_0$ when the bound on the number of slope primes is fixed. Expand at most six divisor indices. The functions have absolute value at most one before summation, with common period per term at most $D_s^6$. The total discrepancy in using complete means is $O(D_s^{12})$. Take absolute values \textbf{after} taking each complete mean and factor by the Chinese remainder theorem, then relax the divisor cutoffs to $p\le D_s$. At a prime away from the slopes a single occurrence has mean zero. Two occurrences on just one form give $1/(p-1)$. For distinct roots a term involving multiple forms costs $O(1/p^2)$ by splitting into roots and nonroots. At a root collision the bound is $O(1/p)$ and is covered by $G$. A slope prime has a nonzero constant for every form whose slope it divides, so its local factor is bounded. Mertens' estimate gives $O(L^b)$ for the other factors, canceled by normalization.
+for an absolute $C_0$ when the bound on the number of slope primes is fixed. Expand at most six divisor indices. The functions have absolute value at most one before summation, with common period per term at most $D_s^6$. The total discrepancy in using complete means is $O(D_s^{12})$. Take absolute values \textbf{after} taking each complete mean and factor by the Chinese remainder theorem, then relax the divisor cutoffs to $p\le D_s$. At a prime away from the slopes a single occurrence has mean zero. Two occurrences on just one form give $1/(p-1)$. Away from slope primes and collisions, two single occurrences on distinct forms have mean $-1/(p-1)^2$. More generally, for a term involving at least two forms, each of at most three roots contributes at most $1/(p(p-1))$ in absolute value to the mean, since at least one other form is nonzero there. On the remaining residues the product is bounded by $(p-1)^{-2}$. Thus the sum of absolute local means including the empty term is $1+b/(p-1)+O(p^{-2})$ away from slopes and collisions. At a collision the union of roots has density at most $b/p$. At a root collision the bound is $O(1/p)$ and is covered by $G$. A slope prime has a nonzero constant for every form whose slope it divides, so its local factor is bounded. Mertens' estimate gives $O(L^b)$ for the other factors, canceled by normalization. The weight is nonnegative and dominates a constant multiple of $\log y$ on primes $D_s<y\le X^2$.
 
 For $d=1$ or a prime up to $X^{1/10}$, $r\in\mathcal P_R$ and $K\asymp X/(Rd)$ we claim
 \begin{equation*}
@@ -574,7 +574,7 @@ Fix a large constant $B_1$ and $Q=L^{B_1}$. The part of (11) with $q\le Q$ has a
 \]
 It equals $u_r(k)$ at $y=rk$ on the chosen classes. Uniformly for any interval $I$, $\int_I G_*(y)\,dy\ll_J N_S L^{-J}$ for every fixed $J$, since consecutive full blocks give a single prime interval to which Siegel--Walfisz applies and the two partial blocks cost $O(H_S ML)$. The sup norm is $O(ML)$.
 
-For each fixed $J$ and $L^{J+12}\le|\xi|\le X^2$ one has
+For each fixed $J$ and $L^{J+12}\le|\xi|\le X^2$, uniformly for $q\le L^{B_1}$ and every reduced $\gamma\bmod qM$, one has
 \[
  \sum_{\substack{R<r\le2R\ {\rm prime}\\r\equiv\gamma\bmod qM}} r^{i\xi}
                  \ll_{J,B_1} R L^{-J}.
@@ -626,7 +626,7 @@ For fixed $s$ the separated contribution to the moment is an inner product over 
 \setcounter{section}{12}
 \section{Two passes through the divisor set}
 
-\textbf{First pass.} Use $C=M$. Every $r\in\mathcal P_R$ satisfies $Q(2r)$ without a density theorem. Indeed $g\mid (r-1)/2$ in [Y, (2.2)], so [Y, Lemma 3.1(i)] gives a skew conference matrix at $(r-1)/2$. Adding the identity gives a real Hadamard matrix of that order. Apply the finite [F2, Proposition 9] at $P=r$.
+\textbf{First pass.} Use $C=M$. Every $r\in\mathcal P_R$ satisfies $Q(2r)$ without a density theorem. Indeed $g\mid (r-1)/2$ in [Y, (2.2)], so [Y, Lemma 3.1(i)] gives a skew conference matrix at $(r-1)/2$. Adding the identity gives a real Hadamard matrix of that order. Here $(r-1)/2\le4X$, and every real Hadamard matrix is also a fourth-root Hadamard matrix. Apply the finite [F2, Proposition 9] at $P=r$.
 
 Outside $O(\mathcal X/\mu)$ targets the number of divisors is at least $\mu/2$ and the absolute value of the inner sum in (8) is at most $\mu/8$. Thus the average of $f_R(m/r)$ over the available divisors is at least $3/4$. Some divisor gives a value at least $1/2$. Lemma 3 excludes at most $O(XL^{-3/2+o(1)})$ additional targets even before the prime restriction. For the rest apply the finite theorem. We have proved both block assertions with relative error
 \[
@@ -642,7 +642,7 @@ For prime targets $P\le x$, discard $2^\nu>(\log x)^2$ at cost $O(x/(\log x)^2)$
 \]
 Indeed throughout the grid $\log\log r$ is between $(9/10)\log L$ and $\log L$ up to bounded endpoint errors. By partial summation the first-pass bound costs at most $(\log L)^{-1+o(1)}$ times $O(\log L)$, including the endpoints.
 
-An arbitrary deletion could destroy cancellation in the separated estimate. We apply (8) \textbf{before deletion}. By the last bound of \S{}11 the deleted part alone has second moment $O(\mathcal X(\eta+\eta^2))$ on the sample, using $\beta\gg L$ for primes. This is $O(\mathcal X\mu)$ since $\eta\ll(\log L)^{o(1)}$. The squared triangle inequality therefore gives (8) on the retained set as well. Its reciprocal mass is $\mu'=\mu-\eta\sim\mu$. Use the divisor count of \S{}10 directly on that subset. Outside $O(\mathcal X/\mu)$ exceptions the retained count is at least $\mu'/2$ and the retained centered sum is at most $\mu'/8$ in absolute value. Repeat Lemma 3 and its corollary and the dyadic summation. For the integer sample discard $m\le\sqrt x$ and sum directly over the remaining blocks.
+An arbitrary deletion could destroy cancellation in the separated estimate. We apply (8) \textbf{before deletion}. The first-pass error is uniform above the grid minimum, which tends to infinity. By the last bound of \S{}11 the deleted part alone has second moment $O(\mathcal X(\eta+\eta^2))$ on the sample, using $\beta\gg L$ for primes. This is $O(\mathcal X\mu)$ since $\eta\ll(\log L)^{o(1)}$. The squared triangle inequality therefore gives (8) on the retained set as well. Its reciprocal mass is $\mu'=\mu-\eta\sim\mu$. Use the divisor count of \S{}10 directly on that subset. Outside $O(\mathcal X/\mu)$ exceptions the retained count is at least $\mu'/2$ and the retained centered sum is at most $\mu'/8$ in absolute value. Repeat Lemma 3 and its corollary and the dyadic summation. For the integer sample discard $m\le\sqrt x$ and sum directly over the remaining blocks.
 
 This proves the two-switch bounds of Theorem 1. The three real prime orders follow by the corollary in \S{}2. The first pass needed only the finite skew conference and prime transfer, so this use of the prime conclusion to improve the supply of fillers is noncircular. $\square$
 
