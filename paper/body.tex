@@ -72,7 +72,7 @@ Form
 \]
 Its row Gram is $(s+4)I=4PI$, with cross block $HR_*-L_*^tL_*HR_*/4=0$. The lower right block is the negative transpose of the transformed sign matrix.
 
-For clarity, here is the complete last step. Take two disjoint sets of $P-1$ ordinary points and two shared extra points $e,f$. Give each point four labels. The two column halves of $Z$ have one column per ordinary label on their respective sides. For each side add in direct sum a Paley conference of order $P+1$ tensored with $F\otimes F$, on that side and the two extras. Each summand has weight $4P$. Each of the $8P$ labels now occurs on two columns. Every row meets each label at most once.
+For clarity, here is the complete last step. Take two disjoint sets of $P-1$ ordinary points and two shared extra points $e,f$. Give each point four labels. The two column halves of $Z$ have one column per ordinary label on their respective sides. For each side add in direct sum a Paley conference of order $P+1$ tensored with $F\otimes F$, on that side and the two extras. Either conference type works, since we use only the zero diagonal, sign entries off the diagonal and $CC^t=PI$. Each summand has weight $4P$. Each of the $8P$ labels now occurs on two columns. Every row meets each label at most once.
 
 Four conference rows omit each specified ordinary point on their side, seeing the rest of the side and both extras. They pair with the four rows of $Z$ that see that point and all ordinary points on the other side. The conference rows omitting $e$ on one side pair with those omitting $f$ on the other, in both directions. Each pair has complementary labels, hence disjoint column supports. Replace every row pair by its sum and difference. This doubles the weight to $8P$ and gives one hit per label per row. Right multiplication by $F$ within every label fills the entries by signs and doubles the weight again. The order is $2s+8(P+1)=16P$. $\square$
 
@@ -92,11 +92,13 @@ Use [Y, Theorem 2.1] with $L=De$ for odd $e$, $w=qL$ with $q>0$ divisible by $g$
  n=w-u,\quad v=L-u,\quad p=w-2u-1,\quad k=u+1=2t,\quad
  \ell=L/2,\quad j=\ell-u,\quad v=\ell+j .
 \]
+Throughout \S{}\S{}3--7 the scalar $t$ means $k/2$, whereas a superscript $t$ on a matrix denotes transpose. We write $p+1$ explicitly for the side size called $a$ by Young, reserving $a,c$ for the two sparse weights. The omission table $Z$ of \S{}5 is local to that section and distinct from the matrix in Lemma 1. The correction arrays $h$ in \S{}\S{}5 and 6 live on different groups and are chosen separately.
+
 Require $p$ prime, $\min(u,v)\ge8gG^2$, $L\ge100k$ and $L\ge u(\log u)^3$. We additionally require that $k$ be a sum of three squares.
 
 A weighing matrix of weight $n$ is a square matrix $W$ over $\{0,\pm1\}$ with $WW^t=nI$. A labelled matrix before folding has $2n$ column labels of common multiplicity called the width. Every row meets $n$ distinct labels, its pattern. A balanced collection has equal counts of every pattern and its complement. Direct sums with common labels add widths.
 
-\textbf{Lemma 2 (finite construction).} With these hypotheses there is a balanced labelled matrix of width $4d'$ with $d'$ odd, $d'\ll B^2L^{14}$, and signed permutations satisfying (1) with this matrix in place of $H$. For any prime $r\ge C B^3 L^{14}$ with $Q(2r)$ we obtain $H(8nr)$ with (1), where $C$ is an absolute constant.
+\textbf{Lemma 2 (finite construction).} With these hypotheses there is a balanced labelled matrix of width $4d'$ with $d'$ odd, $d'\ll B^2L^{14}$, and signed permutations satisfying (1) with this matrix in place of $H$. On column labels the switches induce respectively the tag reversal $\sigma$ and the side exchange $\tau$ of \S{}3.1. The latter fixes the shared labels $E$ pointwise. The label orbits outside $E$ have size four, and those in $E$ have size two. For any prime $r\ge C B^3 L^{14}$ with $Q(2r)$ we obtain $H(8nr)$ with (1), where $C$ is an absolute constant.
 
 \setcounter{subsection}{0}
 \subsection{The two actions}
@@ -119,7 +121,7 @@ Start with $2d$ copies of [Y, \S{}4.2] and one matrix of [Y, \S{}4.4] with $2d$ 
  D_1=\begin{pmatrix}P_y&P_z\\P_z&-P_y\end{pmatrix},\quad
  U=C_p\otimes I_{2d},\quad V=I\otimes D_0+J_p\otimes D_1 .
 \]
-The symmetric channel matrices commute and $D_0^2+D_1^2=kI$. Thus $VV^t=V^tV=kI$, $UV^t=VU$, and the matrix $\left(\begin{smallmatrix}U&V\\V&-U\end{smallmatrix}\right)$ has weight $n=p+k$. For the first switch use the same diagonal formula with $J_0=J_p\otimes I_{2d}$. It anticommutes with $U$ and commutes with $V$. For the second use $S_2=J\otimes I$, $T_2=-S_2$ on the two halves. Direct block multiplication verifies (1). Use identical labels on corresponding channels of the two sides.
+The symmetric channel matrices commute and $D_0^2+D_1^2=kI$. Thus the block $V'$ of [Y, \S{}4.4] equals $V$ because it transposes only the channel matrices. The full transpose is $V^t=I\otimes D_0-J_p\otimes D_1$, which need not equal $V$. Thus $VV^t=V^tV=kI$, $UV^t=VU$, and the matrix $\left(\begin{smallmatrix}U&V\\V&-U\end{smallmatrix}\right)$ has weight $n=p+k$. For the first switch use the same diagonal formula with $J_0=J_p\otimes I_{2d}$. It anticommutes with $U$ and commutes with $V$. For the second use $S_2=J\otimes I$, $T_2=-S_2$ on the two halves. Direct block multiplication verifies (1). Use identical labels on corresponding channels of the two sides.
 
 The two halves of each first matrix have labels $A\cup E,A'\cup E$ respectively, aligned at corresponding positions. The dense block misses its own pair, so an identity entry on a shared label never duplicates a hit. Across the first matrices there are $2d$ columns per side-specific label and $4d$ per shared label. The second matrix adds $2d$ per side-specific label and none on $E$. Hence the total order is $8nd$ and all labels have width $4d$.
 
@@ -166,9 +168,9 @@ where $|U|=k-2$ and the four displayed points are distinct outside $U$. It has t
 \[
  ((A\cup E)\setminus S)\cup\{b\},\qquad (A'\setminus\{b\})\cup S ,
 \]
-with $|S|=k$ in the unprimed group and $b$ in its primed mate. The second set is the complement of the first. Let $f(S,b)$ be the first count minus the second, and $f'$ the reverse-side array. Write $C(h)_{Xb}=\sum_{S\ni X}h(S,b)$. Any two arrays $h,h'$ of combined norm $N$ with zero total at each marker, zero point degrees, even pair degrees and $C(h)=C(h')^t$ can be added by $O(k^3N)$ copies of [Y, (6.3)]. Different groups run in parallel with the maximum cost. Each copy has width $2b_Y$, $b_Y=8B\,\operatorname{lcm}(\ell,j)\ll BL^2$, and $O(b_Y L)$ exceptional rows seeing one full ordinary side.
+with $|S|=k$ in the unprimed group and $b$ in its primed mate. The second set is the complement of the first. Let $f(S,b)$ be the first count minus the second, and $f'$ the reverse-side array. Write $C(h)_{Xb}=\sum_{S\ni X}h(S,b)$. \textbf{Lemma 2.1 (two arrays of corrections).} In one ordinary group let $h,h'$ be integral arrays in the two directions, of combined norm $N$. Suppose that (i) each array sums to zero at every marker, (ii) after summing over markers, each array has zero point degrees and even pair degrees, and (iii) $C(h)=C(h')^t$. Then one can add $h,h'$ simultaneously to the two difference arrays using $O(k^3N)$ copies of [Y, (6.3)]. Different ordinary groups can be treated independently in the same copies, at the maximum cost over the groups. Each copy has width $2b_Y$, $b_Y=8B\,\operatorname{lcm}(\ell,j)\ll BL^2$, and $O(b_Y L)$ exceptional rows seeing one full ordinary side.
 
-For the second assertion, [Y, \S{}6.5] uses only these array properties. Expand the zero-margin mixed matrix in rooted rank-one differences of standard basis vectors, at most $kN$ signed terms. The joint moves of \S{}6.4(1) remove both mixed tables, preserving the vectors summed over markers. The remaining norm is $O(kN)$. Decompose each marker into rectangles by Lemma 5.1(i), then move them to one marker by \S{}6.4(2). The vector there is the original marker sum, of norm at most $N$. Lemma 5.1(ii) and \S{}6.4(3) finish. Reversing the target sign gives addition instead of cancellation. [Y, \S{}5.1] realizes both signs with actual positive copies. The untouched labelling contributes zero on extra groups.
+\textbf{Proof.} We give the argument of [Y, \S{}6.5] for the stated hypotheses. Expand the zero-margin mixed matrix in rooted rank-one differences of standard basis vectors, at most $kN$ signed terms. The joint moves of \S{}6.4(1) remove both mixed tables, preserving the vectors summed over markers. The remaining norm is $O(kN)$. Decompose each marker into rectangles by Lemma 5.1(i), then move them to one marker by \S{}6.4(2). The vector there is the original marker sum, of norm at most $N$. Lemma 5.1(ii) and \S{}6.4(3) finish. Reversing the target sign gives addition instead of cancellation. [Y, \S{}5.1] realizes both signs with actual positive copies. The untouched labelling contributes zero on extra groups. $\square$
 
 \begin{itemize}
 \item For the final correction, counts on full patterns are taken modulo $e_S+e_{S^c}=0$. In this quotient [Y, \S{}\S{}5.1, 7.2] realizes either sign of a doubled rectangle or third difference on $n$-sets with a bounded number of units of width $4B$. This also applies after adjoining a common set to lift differences on smaller subsets. Zero in the quotient means exactly equal counts on each complementary pair.
@@ -400,7 +402,7 @@ There is one block of each of the first two types and four of the third in that 
 \item The support is symmetric in source and destination. Within each bit the two diagonal blocks have identical unsigned support after translating $h$ by three, and that change adds a constant offset absorbed into the physical position. Thus $R_1=R_0^t$ by transposing the cross-bit terms. Simultaneous tag reversal preserves both tables.
 \end{itemize}
 
-These are all three incidence facts of \S{}3.2. Since $D_0,D_1$ are symmetric and commute, the second weighing matrix and both signed switches in \S{}3.1 work unchanged. The first matrices need just the same odd $d$ and the specified weights. The ordinary correction, exceptional correction, width estimate, equivariant matching and fill in \S{}\S{}4--7 therefore give the conclusion of Lemma 2 under (4).
+These are all three incidence facts of \S{}3.2. Here same-tag edges may change the bit. The argument for simultaneous hits above replaces the bit-preservation argument in \S{}3.2(2). The corrections in \S{}\S{}5--6 use only the counts indexed by the source bit and the transpose relation. Since $D_0,D_1$ are symmetric and commute, the second weighing matrix and both signed switches in \S{}3.1 work unchanged. The first matrices need just the same odd $d$ and the specified weights. The ordinary correction, exceptional correction, width estimate, equivariant matching and fill in \S{}\S{}4--7 therefore give the conclusion of Lemma 2 under (4).
 
 \setcounter{section}{8}
 \section{Placing the extra divisor in the gap}
@@ -415,7 +417,7 @@ Write $N,Y,H$ for the scale parameters when $R$ is fixed. In particular $Y\ge L^
  f_R(n)=\frac{\Phi}H \sum_{\substack{p\in I_s\ {\rm prime}\\p\equiv2n-1\bmod M}}\log p,\qquad g_R(n)=f_R(n)-1.
 \]
 
-\textbf{Lemma 3.} At a fixed scale, among the $n\in[N/2,2N]$ with $f_R(n)\ge1/2$, at most $O(NL^{-3/2+o(1)})$ fail the following condition: there exist primes $p,e,\lambda$ with
+\textbf{Lemma 3.} At a fixed scale, among the integers $N/2\le n\le2N$ with $f_R(n)\ge1/2$, at most $O(NL^{-3/2+o(1)})$ fail the following condition. There exist primes $p,e,\lambda$ with
 \begin{equation*}
  p\in I_s,\quad Y<e\le2Y,\quad Me\mid 2n-1-p,\quad
  W<\lambda\le2W,\quad \lambda\equiv5\bmod8,\quad p\equiv n\bmod\lambda .
@@ -428,7 +430,7 @@ Write $N,Y,H$ for the scale parameters when $R$ is fixed. In particular $Y\ge L^
  \lambda\sum_{b\bmod\lambda}|T_{\lambda,b}-T/\lambda|^2
                  \ll HL T.                               \tag{6}
 \end{equation*}
-For a direct proof, put the weights on an interval of $H$ consecutive integers translated to start at zero, and let $S(\theta)$ be their exponential sum. Orthogonality gives the left side as the sum of $|S(l/\lambda)|^2$ over $1\le l<\lambda$. These points on the circle have spacing at least $1/(4W^2)$. Center disjoint intervals of length $1/H$ there. At each center bound $|S|^2$ by the average on its interval plus the integral of $2|SS'|$. Summing, Parseval and Cauchy--Schwarz bound the result by a constant times $H$ times the sum of squared weights, at most $O(HL T)$.
+For a direct proof, put the weights on an interval of $H$ consecutive integers translated to start at zero, and let $S(\theta)$ be their exponential sum. Orthogonality gives the left side as the sum of $|S(l/\lambda)|^2$ over $1\le l<\lambda$. These points on the circle have spacing at least $1/(4W^2)$. Here $H\gg L^{96}$, so $H\ge4W^2$ for large $X$. Center disjoint intervals of length $1/H$ there. At each center bound $|S|^2$ by the average on its interval plus the integral of $2|SS'|$. Summing, Parseval and Cauchy--Schwarz bound the result by a constant times $H$ times the sum of squared weights, at most $O(HL T)$.
 
 If a fraction $\epsilon_\lambda$ of residues have weight below $T/(2\lambda)$, their contribution for that prime to (6) is at least $\epsilon_\lambda T^2/4$. By the prime number theorem modulo eight there are $\gg W/\log W$ available primes. One of them has
 \[
@@ -456,7 +458,12 @@ using zero elsewhere in both functions. At $2(n-s)-1$ the ordinary unnormalized 
 
 At any fixed frequency of the unnormalized transform, fix $s/H\bmod M$. The dyadic indicator is now fixed. Each prime $e$ contributes a mean-zero periodic function of the successive block index of period $e$, since $(HM,e)=1$. Its magnitude is at most two since $5H<e$. In the fourth power of the absolute value, any tuple with a singleton prime has mean zero over its joint period by the Chinese remainder theorem. There are $O(Y^2)$ remaining tuples, and the total incomplete-period error in the average is $O(Y^8 HM/N)=o(1)$, using $Y\le X^{1/1000}$ and $N\ge X^{9/10}$. Thus the average fourth power per frequency is $O(Y^2)$. Summing over frequencies before taking the square root gives an average of $O(Y\sqrt H)$ for the maximum squared transform. Parseval bounds the squared convolution sum on one block by $O(HL^2)$ times that maximum. This uses only the squared norm of $A_s$, so the additional restriction on $p$ incurs no loss. Summing the blocks gives the first bound in (7). The second uses $\Phi,\rho^{-1}\ll L$, $H\gg Y/L^4$ and $\sqrt Y\ge L^{50}$.
 
-For the assigned class we have $f_{\lambda,b}\ge1/(4\lambda)\ge1/(8W)$. Failure of (5) forces $F_{\lambda,b}=0$. Sum (7) over \textbf{all} $O(W^2)$ choices of $\lambda,b$, allowing another factor $64W^2$ from the threshold. The exceptional count is $O(NW^4L^{-38})=O(NL^{-28})$. Thus the adaptive choice does not require a mean square for changing residue classes. This proves Lemma 3. $\square$
+For the assigned class we have $f_{\lambda,b}\ge1/(4\lambda)\ge1/(8W)$. Failure of (5) forces $F_{\lambda,b}=0$. Sum (7) over \textbf{all} $O(W^2)$ choices of $\lambda,b$, allowing another factor $64W^2$ from the threshold. The exceptional count is $O(NW^4L^{-38})=O(NL^{-28})$. Thus the adaptive choice does not require a mean square for changing residue classes. In total the exception count is
+\[
+ \ll N\left(\frac{\Phi^2 L\log W}{W}+\frac{\Phi W}{H}+W^4 L^{-38}\right)
+ \ll NL^{-3/2+o(1)}.
+\]
+This proves Lemma 3. $\square$
 
 \textbf{Corollary.} Suppose $r$ is a prime divisor of $m$ with $R<r\le2R$ and $Q(2r)$. If $n=m/r$ satisfies (5), then $H(8m)$ exists with (1).
 
@@ -514,13 +521,34 @@ Set $D_s=X^{1/1000}$ and
 \]
 For primes $y>D_s$ the inner sum is $\sum_{d\le D_s}\mu_{\rm Mob}(d)^2/\varphi(d)\gg L$ by the positive density of squarefree integers. Thus $\beta(y)\gg L$ there. To prove (8) for shifted primes it suffices to use all odd integers with weight $\beta(Am+1)$ and bound the weighted sum by $O(X\mu)$.
 
-For $b\le3$ primitive linear forms $a_i k+b_i$ having nonzero pair determinants, with boundedly many distinct primes in the product of slopes, one has on any interval of length $T\ge X^{7/10}$
+\textbf{Lemma 4 (mean of the majorant).} Let $1\le b\le3$ and let $a_i k+b_i$ be primitive integer linear forms with nonzero slopes, nonzero pair determinants and at most $B_0$ distinct prime factors in the product of the slopes. On any interval of length $T\ge X^{7/10}$,
 \begin{equation*}
  \sum_k\prod_i\beta(a_i k+b_i)
- \ll T\prod_{i<j}G(a_i b_j-a_j b_i),\qquad
- G(v)=\prod_{p\mid v}(1+C_0/p)                                  \tag{9}
+ \ll_{B_0} T\prod_{i<j}G(a_i b_j-a_j b_i),\qquad
+ G(v)=\prod_{p\mid v}(1+C_0/p) \tag{9}
 \end{equation*}
-for an absolute $C_0$ when the bound on the number of slope primes is fixed. Expand at most six divisor indices. The functions have absolute value at most one before summation, with common period per term at most $D_s^6$. The total discrepancy in using complete means is $O(D_s^{12})$. Take absolute values \textbf{after} taking each complete mean and factor by the Chinese remainder theorem, then relax the divisor cutoffs to $p\le D_s$. At a prime away from the slopes a single occurrence has mean zero. Two occurrences on just one form give $1/(p-1)$. Away from slope primes and collisions, two single occurrences on distinct forms have mean $-1/(p-1)^2$. More generally, for a term involving at least two forms, each of at most three roots contributes at most $1/(p(p-1))$ in absolute value to the mean, since at least one other form is nonzero there. On the remaining residues the product is bounded by $(p-1)^{-2}$. Thus the sum of absolute local means including the empty term is $1+b/(p-1)+O(p^{-2})$ away from slopes and collisions. At a collision the union of roots has density at most $b/p$. At a root collision the bound is $O(1/p)$ and is covered by $G$. A slope prime has a nonzero constant for every form whose slope it divides, so its local factor is bounded. Mertens' estimate gives $O(L^b)$ for the other factors, canceled by normalization. The weight is nonnegative and dominates a constant multiple of $\log y$ on primes $D_s<y\le X^2$.
+for an absolute constant $C_0$.
+
+\textbf{Proof.} The weight is nonnegative and satisfies $\log y\ll\beta(y)$ on primes $D_s<y\le X^2$. Expand at most six divisor indices. Each summand before normalization has absolute value at most one and period at most $D_s^6$. Replacing sums by $T$ times complete means costs $O(D_s^{12})$ in total. Take absolute values after taking each mean and factor by the Chinese remainder theorem. Dropping the size restrictions on the indices while retaining only primes $p\le D_s$ now gives an upper bound.
+
+At a prime dividing no slope the local means are as follows, with each form occurring at most twice.
+
+\begin{center}
+\begin{tabular}{ll}
+\toprule
+Occurrences & Mean or bound \\
+\midrule
+None & $1$ \\
+One & $0$ \\
+Two on a single form & $1/(p-1)$ \\
+One on each of two forms with distinct roots & $-1/(p-1)^2$ \\
+Other mixed terms with distinct roots & $O(p^{-2})$ \\
+Mixed terms with a root collision & $O(p^{-1})$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Indeed each factor equals $-1$ at its root and $1/(p-1)$ elsewhere. For distinct roots in a mixed term, each root contributes at most $1/(p(p-1))$ to the absolute mean, and off the roots the product has modulus at most $(p-1)^{-2}$. With a collision the roots occupy at most $b/p$ of the residues. At slope primes the local factor is bounded by an absolute constant since there are at most $2^6$ choices. Elsewhere the sum of absolute local means is $1+b/(p-1)+O(p^{-2})$ away from collisions, with the extra cost at collisions absorbed by the factors $G$. Mertens' estimate gives $O_{B_0}(L^b)$ before normalization by $L^{-b}$. This proves (9). $\square$
 
 For $d=1$ or a prime up to $X^{1/10}$, $r\in\mathcal P_R$ and $K\asymp X/(Rd)$ we claim
 \begin{equation*}
@@ -574,12 +602,17 @@ Fix a large constant $B_1$ and $Q=L^{B_1}$. The part of (11) with $q\le Q$ has a
 \]
 It equals $u_r(k)$ at $y=rk$ on the chosen classes. Uniformly for any interval $I$, $\int_I G_*(y)\,dy\ll_J N_S L^{-J}$ for every fixed $J$, since consecutive full blocks give a single prime interval to which Siegel--Walfisz applies and the two partial blocks cost $O(H_S ML)$. The sup norm is $O(ML)$.
 
-For each fixed $J$ and $L^{J+12}\le|\xi|\le X^2$, uniformly for $q\le L^{B_1}$ and every reduced $\gamma\bmod qM$, one has
+\textbf{Lemma 5 (prime sum in an enlarged progression).} On the scales of \S{}10, uniformly for $1\le q\le L^{B_1}$, every reduced class $\gamma\bmod qM$, each fixed $J>0$ and $L^{J+12}\le|\xi|\le X^2$, one has
 \[
  \sum_{\substack{R<r\le2R\ {\rm prime}\\r\equiv\gamma\bmod qM}} r^{i\xi}
                  \ll_{J,B_1} R L^{-J}.
 \]
-This follows from [Y, Lemma 10.1] with modulus $qM\le L^{B_1+1}$. Explicitly, for the truncated Perron integral for the von Mangoldt sum with a character modulo $qM$ take height $L^{J+10}$ around frequency $-\xi$. Throughout the contour shift the absolute heights are between $|\xi|/2$ and $3X^2$. In \href{https://arxiv.org/pdf/2210.06457\#page=1}{Khale, Theorem 1.1} the added conductor logarithm is $O_{B_1}(\log L)$, absorbed by $L^{2/3}(\log L)^{1/3}$. The disks of radius $5\epsilon$ centered at $1+2\epsilon+it$, $\epsilon=cL^{-2/3}(\log L)^{-1/3}$ with small $c$, are zero-free and miss the real axis. Partial summation with character period at most $L^{B_1+1}$ still gives polynomial growth in $X$ there. Borel--Carath\'eodory and Cauchy's estimate as in [Y] give $O(L^2)$ for the logarithmic derivative on the contour. The horizontal and truncation costs are $O(RL^2/L^{J+10})$, the shifted vertical cost $O(R^{1-\epsilon}L^2\log L)$, and $\epsilon\log R\gg L^{7/30}(\log L)^{-1/3}$. Character averaging, removal of proper prime powers and partial summation give the assertion for primes.
+\textbf{Proof.} We extend the proof of [Y, Lemma 10.1] to modulus $qM\le L^{B_1+1}$. By [Kh, Theorem 1.1, (1.2)] every Dirichlet character modulo $d\ge3$ has a nonvanishing $L$-function in the region
+\[
+ |t|\ge10,\qquad
+ \sigma\ge1-\frac1{10.5\log d+61.5(\log |t|)^{2/3}(\log\log |t|)^{1/3}}.
+\]
+We apply this with $d=qM$. Explicitly, for the truncated Perron integral for the von Mangoldt sum with a character modulo $qM$ take height $L^{J+10}$ around frequency $-\xi$. Throughout the contour shift the absolute heights are between $|\xi|/2$ and $3X^2$. In \href{https://arxiv.org/pdf/2210.06457\#page=1}{Khale, Theorem 1.1} the added conductor logarithm is $O_{B_1}(\log L)$, absorbed by $L^{2/3}(\log L)^{1/3}$. The disks of radius $5\epsilon$ centered at $1+2\epsilon+it$, $\epsilon=cL^{-2/3}(\log L)^{-1/3}$ with small $c$, are zero-free and miss the real axis. Partial summation with character period at most $L^{B_1+1}$ still gives polynomial growth in $X$ there. Borel--Carath\'eodory and Cauchy's estimate as in [Y] give $O(L^2)$ for the logarithmic derivative on the contour. The horizontal and truncation costs are $O(RL^2/L^{J+10})$, the shifted vertical cost $O(R^{1-\epsilon}L^2\log L)$, and $\epsilon\log R\gg L^{7/30}(\log L)^{-1/3}$. Character averaging, removal of proper prime powers and partial summation give the assertion for primes. $\square$
 
 For completeness, with Mellin measure $dy/y$ the transform of $G_*$ is $O(L^{-J})$ for any fixed $J$ over any fixed polylogarithmic range by partial integration in the interval bound. Its total squared integral is $O(M^2L^2)$ by Plancherel. Beyond $X^2$ its modulus is $O(N_S ML/(H_S|\xi|))$ by integration on the constant pieces. Plancherel applied to $\sum_{r\equiv\gamma}G_*(ry)$ now gives squared integral $O_{J,B_1}(R^2L^{-J})$ for arbitrary fixed $J$. For each $r$ the step function changes across at most $O(1+N_S/H_S)$ unit intervals. Replacing the continuous integral on the relevant range by a sum over $k$ costs
 \[
@@ -640,9 +673,9 @@ For prime targets $P\le x$, discard $2^\nu>(\log x)^2$ at cost $O(x/(\log x)^2)$
 \[
  \eta\ll(\log L)^{o(1)}.
 \]
-Indeed throughout the grid $\log\log r$ is between $(9/10)\log L$ and $\log L$ up to bounded endpoint errors. By partial summation the first-pass bound costs at most $(\log L)^{-1+o(1)}$ times $O(\log L)$, including the endpoints.
+Indeed throughout the grid $\log\log r$ is between $(9/10)\log L$ and $\log L$ up to bounded endpoint errors. The $o(1)$ in the first-pass error can be taken uniform throughout this range, since the lower endpoint tends to infinity. By partial summation the first-pass bound costs at most $(\log L)^{-1+o(1)}$ times $O(\log L)$, including the endpoints.
 
-An arbitrary deletion could destroy cancellation in the separated estimate. We apply (8) \textbf{before deletion}. The first-pass error is uniform above the grid minimum, which tends to infinity. By the last bound of \S{}11 the deleted part alone has second moment $O(\mathcal X(\eta+\eta^2))$ on the sample, using $\beta\gg L$ for primes. This is $O(\mathcal X\mu)$ since $\eta\ll(\log L)^{o(1)}$. The squared triangle inequality therefore gives (8) on the retained set as well. Its reciprocal mass is $\mu'=\mu-\eta\sim\mu$. Use the divisor count of \S{}10 directly on that subset. Outside $O(\mathcal X/\mu)$ exceptions the retained count is at least $\mu'/2$ and the retained centered sum is at most $\mu'/8$ in absolute value. Repeat Lemma 3 and its corollary and the dyadic summation. For the integer sample discard $m\le\sqrt x$ and sum directly over the remaining blocks.
+An arbitrary deletion could destroy cancellation in the separated estimate. We apply (8) \textbf{before deletion}. By the last bound of \S{}11 the deleted part alone has second moment $O(\mathcal X(\eta+\eta^2))$ on the sample, using $\beta\gg L$ for primes. This is $O(\mathcal X\mu)$ since $\eta\ll(\log L)^{o(1)}$. The squared triangle inequality therefore gives (8) on the retained set as well. Its reciprocal mass is $\mu'=\mu-\eta\sim\mu$. Use the divisor count of \S{}10 directly on that subset. Outside $O(\mathcal X/\mu)$ exceptions the retained count is at least $\mu'/2$ and the retained centered sum is at most $\mu'/8$ in absolute value. Repeat Lemma 3 and its corollary and the dyadic summation. For the integer sample discard $m\le\sqrt x$ and sum directly over the remaining blocks.
 
 This proves the two-switch bounds of Theorem 1. The three real prime orders follow by the corollary in \S{}2. The first pass needed only the finite skew conference and prime transfer, so this use of the prime conclusion to improve the supply of fillers is noncircular. $\square$
 
