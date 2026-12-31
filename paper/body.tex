@@ -2,7 +2,7 @@
 
 A real Hadamard matrix of order $s$ is a matrix $H$ with entries $\pm1$ and $HH^t=sI$; here and below a superscript $t$ denotes transpose. We write $H(s)$ for the statement that one exists. Such a matrix can exist only when $s$ is $1$, $2$ or a multiple of four, and Hadamard's conjecture asserts that every multiple of four occurs. Young [Y] recently proved that almost every multiple of eight is a Hadamard order. His density bound alone does not imply an almost-all result on a family $cP$ with $c$ fixed and $P$ prime, since that family has density zero.
 
-For prime multiples, Farrell [F1] used Young's construction to give $H(4P)$ for almost all primes $P\equiv1\pmod8$. Farrell [F2] and the Hadamard Lab [HL] then proved quaternary results, from which they obtained the real multipliers $4$, $8$ and $32$ for almost all primes $P$ congruent to $1$ modulo $8$, $5$ modulo $8$ and $3$ modulo $4$, respectively. In the last class their quaternary order is $16P$, and passing from it to a real matrix doubles the order. This paper removes that doubling: we obtain real order $16P$ for almost all primes $P\equiv3\pmod4$, and hence for almost all primes.
+For prime multiples, Farrell [F1] used Young's construction and the dyadic nonvanishing input (G) below to obtain $H(4P)$ for almost all primes $P\equiv1\pmod8$. Farrell [F2] and the Hadamard Lab [HL] obtained quaternary results giving the real multipliers $4$, $8$ and $32$ for almost all primes $P$ congruent to $1$ modulo $8$, $5$ modulo $8$ and $3$ modulo $4$, respectively. Farrell uses (G) in both papers and treats it as a theorem. The Hadamard Lab obtains all three rows without (G). In the last class their quaternary order is $16P$, and passing from it to a real matrix doubles the order. This paper removes that doubling: we obtain real order $16P$ for almost all primes $P\equiv3\pmod4$, and hence for almost all primes.
 
 \subsection{Results}
 
@@ -30,7 +30,7 @@ $P\equiv1\bmod8$ & $4P$ \\
 In particular $H(16P)$ holds for almost all primes by doubling in the latter two classes. Among odd integers $m\le x$ there are $O(x\delta(x))$ exceptions to the assertion at $8m$ with (1).
 \end{stmt}
 
-The orders $8P$ and $4P$ in the last two rows were known for almost all primes in those classes [F2, HL]; we include them because the same input gives them. The new case is the first row.
+The last two rows were known [F2, HL]. We include them because the same input gives them. In all three prime classes [HL, Theorem 1.2] gives the exceptional bound $O((x/\log x)(\log\log x/\log x)^{1/4})$ without (G), at real orders $32P$, $8P$ and $4P$, respectively, in the order of our table. For the last two rows this improves on the bound in Theorem 1 and matches the bound in Theorem 2 below.
 
 \begin{stmt}{Theorem 2}{}
 Under (G) of [F1], all these conclusions hold with
@@ -39,13 +39,15 @@ Under (G) of [F1], all these conclusions hold with
 \]
 \end{stmt}
 
+For real prime orders the new bounds concern $16P$ for $P\equiv3\bmod4$. Both theorems also give the stated bounds for the two simultaneous switches at order $8m$ in the integer and prime samples.
+
 Here (G) means nonvanishing on $\Re s>1/2$ of Dirichlet $L$-functions of power-of-two modulus, including imprimitive characters, away from the pole at one. We state this input explicitly to separate the two arguments. Short-interval distribution assumptions enter only in the proof of Theorem 2. The proof of Theorem 1 uses classical unconditional estimates, including Siegel--Walfisz and Bombieri--Vinogradov. We make no assertion about effective thresholds.
 
 \subsection{What is new}
 
 Two steps are new. The first is Lemma 1 in Section 2. Its input is a real Hadamard matrix of order $4(P-1)$ with two switches, for an odd prime $P$, and its output is a real Hadamard matrix of order $16P$. After signs are forgotten, the row and column permutations each give a free action of the Klein four group. The two switches allow successive normalized Walsh transforms on these four-point orbits while preserving sign entries. The final step is an order-four form of the paired conference lift that Kline [K] used for order $4792$, which combines the input and the negative transpose of its transform with two Paley conference matrices of order $P+1$.
 
-The second step supplies the input. We follow Young's construction [Y] at order $8m$, where $m$ is the odd part of $P-1$, and keep both switches through every correction it makes. We make each correction together with its three translates under the switches. The pattern counts are not assumed to be divisible by four. Sections 3--7 handle this by splitting the mixed incidence matrix first and by changing the representatives of the exceptional counts. The prime sample needs its own analytic argument, in Sections 8--13, because the integers $(P-1)/2^\nu$ form too sparse a set for Young's estimate alone to control the exceptions.
+The second step supplies the input. We follow Young's construction [Y] at order $8m$, where $m$ is the odd part of $P-1$, and keep both switches through every correction it makes. We make each correction together with its three translates under the switches. The pattern counts are not assumed to be divisible by four. Sections 3--7 handle this when the gap is a sum of three squares by splitting the mixed incidence matrix first and changing the representatives of the exceptional counts. Section 8 treats the other gaps using an extra prime divisor $\lambda$ as in (5). Section 9 gives a common test for both samples. The prime sample needs its own analytic argument in Sections 10--13, because the integers $(P-1)/2^\nu$ form too sparse a set for Young's estimate alone to control the exceptions.
 
 The family of orders $16P$ has density zero among the positive integers. Theorem 1 therefore leaves the density question at $4m$ with $m$ odd open, and it does not increase Young's lower bound of $1/8$ for the density of real Hadamard orders.
 
@@ -83,7 +85,7 @@ Form
 \]
 Its row Gram is $(s+4)I=4PI$, with cross block $HR_*-L_*^tL_*HR_*/4=0$. The lower right block is the negative transpose of the transformed sign matrix.
 
-For clarity, here is the complete last step. Take two disjoint sets of $P-1$ ordinary points and two shared extra points $e,f$. Give each point four labels. The two column halves of $Z$ have one column per ordinary label on their respective sides. For each side add in direct sum a Paley conference of order $P+1$ tensored with $F\otimes F$, on that side and the two extras. Either conference type works, since we use only the zero diagonal, sign entries off the diagonal and $CC^t=PI$. Each summand has weight $4P$. Each of the $8P$ labels now occurs on two columns. Every row meets each label at most once.
+For clarity, here is the complete last step. Take two disjoint sets of $P-1$ ordinary points and two shared extra points $e,f$. Give each point four labels. The two column halves of $Z$ have one column per ordinary label on their respective sides. On the first side assign the four labels of each ordinary point to the columns of one diagonal block of $R_*^t$, and on the second side to those of one diagonal block of $L_*^t$, using every block once. For each side add in direct sum a Paley conference of order $P+1$ tensored with $F\otimes F$, on that side and the two extras. Either conference type works, since we use only the zero diagonal, sign entries off the diagonal and $CC^t=PI$. Each summand has weight $4P$. Each of the $8P$ labels now occurs on two columns. Every row meets each label at most once.
 
 Four conference rows omit each specified ordinary point on their side, seeing the rest of the side and both extras. They pair with the four rows of $Z$ that see that point and all ordinary points on the other side. The conference rows omitting $e$ on one side pair with those omitting $f$ on the other, in both directions. Each pair has complementary labels, hence disjoint column supports. Replace every row pair by its sum and difference. This doubles the weight to $8P$ and gives one hit per label per row. Right multiplication by $F$ within every label fills the entries by signs and doubles the weight again. The order is $2s+8(P+1)=16P$.
 \end{proof}
@@ -602,11 +604,11 @@ using $W=L^{5/2}$ and $\Phi=(\log L)^{o(1)}$. This proves Lemma 3.
 \end{proof}
 
 \begin{stmt}{Corollary}{}
-Suppose $r$ is a prime divisor of $m$ with $R<r\le2R$ and $Q(2r)$. If $n=m/r$ satisfies (5), then $H(8m)$ exists with (1).
+Suppose $m$ is odd and $r$ is a prime divisor of $m$ with $R<r\le2R$ and $Q(2r)$. If $n=m/r$ satisfies (5), then $H(8m)$ exists with (1).
 \end{stmt}
 
 \begin{proof}
-Take $u=n-1-p$, $k=u+1$, $w=2n-1-p$, $L_g=De$, $q=w/L_g$. Since $p$ is odd for large $X$, $u$ is odd, $g\mid q$ and $w\le4X$. We have
+Take $u=n-1-p$, $k=u+1$, $w=2n-1-p$, $L_g=De$, $q=w/L_g$. Since $n=m/r$ is odd and $p$ is odd for large $X$, $u$ is odd. Also $Me\mid w$ and $M=Dg$ give $g\mid q$, and $w\le4X$. We have
 \[
  3H\le u\le5H-2,\qquad L_g/u\ge DL^4/5 .
 \]
@@ -881,7 +883,7 @@ This proves the two-switch bounds of Theorem 1. The three real prime orders foll
 
 \section{A faster exceptional bound under (G)}
 
-This proof uses \ensuremath{\S}\ensuremath{\S}2--9 and the dyadic summation of \ensuremath{\S}13. We give the details separately to record which estimates need (G). Use the entire grid of \ensuremath{\S}9 with $R\ge L^{10000}$.
+This proof uses \ensuremath{\S}\ensuremath{\S}2--9 and, from \ensuremath{\S}13, the filler supply, the one-switch transfer, the valuation cutoff and the dyadic summation. We give the details separately to record which estimates need (G). Use the entire grid of \ensuremath{\S}9 with $R\ge L^{10000}$.
 
 \paragraph{Populated intervals.} By [F1, Proposition 2 and \ensuremath{\S}5.1] under (G), the number of $n\in[N/2,2N]$ with $f_R(n)<1/2$ is
 \[
@@ -900,7 +902,7 @@ where $\mathcal X=X$ for the integer sample, and $\mathcal X=X/L$ if we also req
              O\left(\frac{x}{\log x}
                        \exp(-c\sqrt{\log\log x})\right)
 \]
-exceptions for some $c>0$, after the dyadic summation and valuation cutoff of \ensuremath{\S}13. One switch at a successful predecessor gives $Q(4m)$, hence $Q(2P)$ when $P\equiv1\bmod8$ by [F2, Proposition 9]. The failed primes in this class have finite reciprocal sum by partial summation and convergence of $\int_1^\infty e^{-c\sqrt t}\,dt$.
+exceptions for some $c>0$, after the dyadic summation and valuation cutoff of \ensuremath{\S}13. One switch at a successful predecessor gives $Q(4m)$. When $P\equiv1\bmod8$, tensoring with a Walsh matrix of order $2^{\nu-3}$ gives $Q((P-1)/2)$, hence $Q(2P)$ by [F2, Proposition 9]. The failed primes in this class have finite reciprocal sum by partial summation and convergence of $\int_1^\infty e^{-c\sqrt t}\,dt$.
 
 \paragraph{Full supply.} Take every grid prime $r\equiv1\bmod8$ with $Q(2r)$. By partial summation in that fixed progression the reciprocal sum is now at least
 \[
