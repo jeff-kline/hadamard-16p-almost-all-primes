@@ -2,7 +2,7 @@
 
 Jeffery Kline
 
-**Status.** Version 0.9.0, provisional, 31 December 2026 (UTC). Released and archived on Zenodo on 31 December 2026 (UTC). Its proofs have been checked only in part, by time-limited AI reviews; no independent human expert has examined them. A full review is planned before version 1.0.0. [Read the paper (PDF)](paper/main.pdf) · [Review record](audit/README.md) · [Release record](ADMISSION.md)
+**Status.** Version 0.9.0, provisional, 31 December 2026 (UTC). Released on 31 December 2026 (UTC); [cite version 0.9.0 by its DOI](https://doi.org/10.5281/zenodo.25823279). Its proofs have been checked only in part, by time-limited AI reviews; no independent human expert has examined them. A full review is planned before version 1.0.0. [Read the paper (PDF)](paper/main.pdf) · [Review record](audit/README.md) · [Release record](ADMISSION.md)
 
 A Hadamard matrix of order $n$ is an $n\times n$ matrix of signs whose rows are pairwise orthogonal. Hadamard's conjecture asks for one at every multiple of four. [Young](https://hexagonmath.org/pdf/2612.10047v1) recently proved that almost every multiple of eight is a Hadamard order. Building on his construction, [Farrell](https://hexagonmath.org/pdf/2612.12647v2) and the [Hadamard Lab](https://github.com/hadamard-matrix-notes/hadamard/blob/569a714050d8bc02ae95cb0a46d81c3202256f4a/research/BH4m.pdf) obtained real Hadamard matrices of orders $4P$, $8P$ and $32P$ for almost all primes $P$ congruent to $1$ modulo $8$, $5$ modulo $8$ and $3$ modulo $4$, respectively.
 
