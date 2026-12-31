@@ -21,6 +21,8 @@ The paper (`paper/body.tex`) is a mechanical conversion of the integrated manusc
 | [Interim finite review](reviews/codex-interim-finite-0507.md) | Codex (the prover), 31 Dec 05:07 UTC | Sections 2–8 of the integrated manuscript | No blocking error | None needed. This is the prover's own rederivation, not a process-separated review |
 | [Analytic review](reviews/codex-analytic-0509.md) | Codex (the prover), 31 Dec 05:09 UTC | Sections 9–14 of the integrated manuscript | No release-blocking error; lead with Theorem 1, keep Theorem 2 under (G) | None needed. The prover's own review |
 | [Source map](reviews/codex-source-map-0508.md) | Codex, 31 Dec 05:08 UTC | Page locations of every imported result in Young, Farrell and Khale | Map recorded | Not yet cross-checked by a separate reader |
+| [Claims check](reviews/codex-claims-fix-1.md) | Codex, 31 Dec 05:09 UTC | Abstract and README against the theorems | No theorem correction; four wording edits | All four applied 31 Dec |
+| [Priority refresh](reviews/codex-priority-refresh-0510.md) | Codex, 31 Dec 05:09 UTC | Hexagon listing, Farrell and Hadamard Lab indexes | No superseding result; targeted only | Recorded; a logged P1 search is still needed |
 | Finite audit A | Fable, time-limited | Sections 2–8, via the component notes | Pending | — |
 | Analytic audit B | Fable, time-limited | Sections 9–14, via the component notes | Pending | — |
 
@@ -28,5 +30,5 @@ The paper (`paper/body.tex`) is a mechanical conversion of the integrated manusc
 
 - A process-separated check of the integrated manuscript itself, as opposed to its component notes.
 - The faster estimate of Section 14 with the integrated manuscript's grid parameters.
-- A claims check of the abstract and README against the theorems.
+- A process-separated claims check of the abstract and README.
 - A logged prior-work search.
