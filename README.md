@@ -26,7 +26,7 @@ Young's preprint [Almost all multiples of eight are Hadamard orders](https://hex
 
 ## Lean formalization
 
-The folder [`lean/`](lean/README.md) formalizes the finite linear algebra of Lemma 1 in Lean 4 with Mathlib; it builds with no `sorry`. The table lists every numbered result. "Partial" means some steps of the proof are formalized and the result itself is not.
+The folder [`lean/`](lean/README.md) formalizes selected finite steps of Lemma 1 in Lean 4 with Mathlib; it builds with no `sorry`. The table lists every numbered result. "Partial" means some steps of the proof are formalized and the result itself is not.
 
 | Result | In Lean |
 |---|---|

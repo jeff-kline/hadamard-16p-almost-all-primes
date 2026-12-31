@@ -34,7 +34,7 @@ The key step preserves two anticommuting signed symmetries through Young's const
 \input{body}
 
 \section*{Formal verification}
-The release repository contains a partial formalization in Lean~4 with Mathlib. It checks the finite linear algebra used in Lemma 1: the Gram identity for $Z$, the zero diagonals of $S_1$, $S_2$ and $S_1S_2$ behind the free Klein four action, the normalization of the two-by-two cells, the Gram matrix of a conference matrix tensored with $F\otimes F$, the sum and difference of orthogonal rows, and the order count. It does not formalize Lemma 1 as a whole, the construction of Sections 3--8 or the analytic argument.
+The release repository contains a partial formalization in Lean~4 with Mathlib. It checks selected steps in Lemma 1: the Gram identity for $Z$, the zero diagonals of $S_1$, $S_2$ and $S_1S_2$ behind the free Klein four action, the transforms of two-by-two cells of the prescribed form, the Gram matrix of a conference matrix tensored with $F\otimes F$, the sum and difference of equal-weight rows with disjoint supports, and the order count. It does not formalize Lemma 1 as a whole, the construction of Sections 3--8 or the analytic argument.
 
 \section*{Role of AI}
 AI assisted the derivations, the formalization, the literature search and the exposition under the author's direction. Process-separated AI reviews checked the proofs; they are not independent expert peer review, and no independent human expert has examined the proofs. The Lean kernel checks the formal proofs. The release repository records the sources, the reviews and their dispositions.
